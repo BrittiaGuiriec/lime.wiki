@@ -4,6 +4,23 @@ The [Command interface](http://godoc.org/github.com/limetext/lime/backend#Comman
 
 The most important method to implement here are the different Run methods (depending on the specific type of command) which will be called to actually execute whatever the command is supposed to be doing. If the default implementation provided by the [DefaultCommand](http://godoc.org/github.com/limetext/lime/backend#DefaultCommand) type is ok for your particular command, the Run method will then be the only method you'll need to write any code for if your command's type [embeds](http://golang.org/doc/effective_go.html#embedding) DefaultCommand. 
 
+# Registering your command with the backend
+
+Commands need to be registered with the backend to show up via the [CommandHandler](http://godoc.org/github.com/limetext/lime/backend#CommandHandler)'s Register method, which takes the name of the command, as well as an instance of your command type.
+
+Typically this is done in the go source file's [niladic init function](http://golang.org/doc/effective_go.html#init) like so:
+
+```go
+func init() {
+	e := backend.GetEditor()
+	// Note for those of you coming from C/C++, it is perfectly fine
+	// in Go to return the address of a local variable
+	if err := e.CommandHandler().Register("my_command", &MyCommand{}); err != nil {
+		log4go.Error("Failed to register command my_command: %s", err)
+	}
+}
+```
+
 # Testing your command
 
 Go comes with [unit testing](http://golang.org/doc/code.html#Testing) functionality built in and every command should implement a test (or more) to ensure that it is functioning as expected and to prevent any regressions.
