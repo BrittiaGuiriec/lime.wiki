@@ -63,4 +63,71 @@ package py
 // #cgo pkg-config: libffi
 import "C"
 ```
-Run go test from gopy as stated in regular build instructions. As gopy tests fail badly on windows, this as far as we can go currently. Stay tuned!
+
+# Build instructions (modified for win)
+### Install required components
+- Go 1.1 or Go 1.2
+	- Download a binary package from http://golang.org/doc/install
+- Python3
+	- use regular Python3, 32 bit version as stated above
+- Oniguruma
+	- YTBD
+- qt5 (Skip this!) (this is way, way broken at the moment, don't even try it unless you want to fix it)(the windows build is also so far from being functional that this is not even a consideration yet)
+	- Follow the instructions at [go-qt5](https://github.com/salviati/go-qt5)
+   
+
+### Compiling Python3 - not needed!
+
+### Set up a cozy environment
+- set GOROOT=\<go installation directory\> e.g ```set GOROOT=C:\Go_1_1_w32```
+- create the following directory
+```bat
+mkdir %GOROOT%\lime-build
+```
+- create set_env_vars.bat file in the newly created directory
+```bat
+set GOPATH=%GOROOT%\lime-build
+set GOARCH=386
+set CPATH=C:\MinGW\include;C:\Qt\Qt5.1.1\5.1.1\mingw48_32\include;C:\Qt\Qt5.1.1\5.1.1\mingw48_32\include\QtCore\5.1.1\QtCore
+set LIBRARY_PATH=C:\MinGW\lib;C:\Qt\Qt5.1.1\5.1.1\mingw48_32\lib
+set PATH=C:\Qt\Qt5.1.1\5.1.1\mingw48_32\bin;C:\MinGW\bin;%path% 
+```
+
+open cmd.exe and stay in the shell for building
+```bat
+cd %GOROOT%\lime-build
+set_env_vars.bat 
+```
+### Download the needed repositories, this will end up in the GOPATH
+	go get -d code.google.com/p/log4go github.com/quarnster/parser github.com/quarnster/util github.com/howeyc/fsnotify
+	git clone --recursive https://github.com/limetext/lime.git %GOPATH%\src\lime
+
+### Modify gopy's cgo.go settings in some editor (e.g. notepad.. ehemm)
+```
+notepad %GOPATH%\src\lime\3rdparty\libs\gopy\lib\cgo.go 
+```
+
+Example of ``` cgo.go ``` settings on Windows:
+
+```Go
+package py
+
+// #cgo CFLAGS: -Ic:/python33/include
+// #cgo LDFLAGS: -Lc:/Python33/libs -Lc:/mingw/lib -ldl -lpython33
+// #cgo pkg-config: libffi
+import "C"
+```
+#### Make sure gopy works
+
+	cd %GOPATH%\src\lime\3rdparty\libs\gopy\lib\cgo.go
+	go install
+	go test
+
+A successful run of ```go test``` will output something similar to (hint: this will not happen):
+
+	tick
+	tick
+	PASS
+	ok    lime/3rdparty/libs/gopy 5.299s
+
+As gopy tests fail badly on windows, this as far as we can go currently. Stay tuned!
