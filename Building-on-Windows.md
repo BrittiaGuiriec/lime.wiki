@@ -117,7 +117,7 @@ import "C"
 ```
 #### Make sure gopy works
 
-	cd %GOPATH%\src\lime\3rdparty\libs\gopy\lib\cgo.go
+	cd %GOPATH%\src\lime\3rdparty\libs\gopy
 	go install
 	go test
 
