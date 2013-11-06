@@ -1,4 +1,6 @@
 This article is a stub and is based on the discussion in [#119](https://github.com/limetext/lime/issues/119)!
+
+TODO: all of this installation is quite polluting. It should be possible to keep it all in one directory, and use bat files to set correct paths and variables etc before building.
  
 Building on windows requires mingw, currently it is only possible to use 32 bit version of mingw for qt5, so for now we are confined to 32 bit setup, even on 64 bit Windows.
 
