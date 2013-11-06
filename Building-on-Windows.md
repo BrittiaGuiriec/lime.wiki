@@ -103,9 +103,7 @@ set_env_vars.bat
 	git clone --recursive https://github.com/limetext/lime.git %GOPATH%\src\lime
 
 ### Modify gopy's cgo.go settings in some editor (e.g. notepad.. ehemm)
-```
-notepad %GOPATH%\src\lime\3rdparty\libs\gopy\lib\cgo.go 
-```
+    notepad %GOPATH%\src\lime\3rdparty\libs\gopy\lib\cgo.go 
 
 Example of ``` cgo.go ``` settings on Windows:
 
