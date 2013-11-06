@@ -31,6 +31,7 @@ Python3
 * Download pexport (bin version) from http://sourceforge.net/projects/mingw/files/MinGW/Extension/pexports/pexports-0.46/ and extract to c:\MinGW
 * Start msys shell(usually located at C:\MinGW\msys\1.0\msys.bat)and run pexports to create a static linking library from python dll:
 ```bash
+$ mount c:/mingw32 /mingw
 $ pexports /c/Windows/SysWOW64/python33.dll >py33.def
 $ dlltool -D python33.dll -d py33.def -l libpython33.a
 $ cp libpython33.a c:/mingw/lib
