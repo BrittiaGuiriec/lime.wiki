@@ -1,4 +1,5 @@
 This article is a stub and is based on the discussion in [#119](https://github.com/limetext/lime/issues/119)!
+### NB: gopy currently fails very badly on Windows, so do *NOT* expect to have working or even fully built code after following these instructions. We are working on solutions.
 
 TODO: all of this installation is quite polluting. It should be possible to keep it all in one directory, and use bat files to set correct paths and variables etc before building.
 TODO? Explain why glib and glib-dev are needed?
@@ -61,4 +62,4 @@ package py
 // #cgo pkg-config: libffi
 import "C"
 ```
-Run go test from gopy as stated in regular build instructions.
+Run go test from gopy as stated in regular build instructions. As gopy tests fail badly on windows, this as far as we can go currently. Stay tuned!
