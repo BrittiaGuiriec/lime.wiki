@@ -36,7 +36,8 @@ $ cp libpython33.a c:/mingw/lib
 
 libffi
 ------
-* Start msys shell(usually located at C:\MinGW\msys\1.0\msys.bat) and run:
+* Download libffi from ftp://sourceware.org/pub/libffi/libffi-3.0.13.tar.gz and extract it to anywhere
+* Start msys shell(usually located at C:\MinGW\msys\1.0\msys.bat) cd to the extracted directory and run:
 ```bash
 $ mount c:/mingw32 /mingw
 $ ./configure --prefix=/mingw
