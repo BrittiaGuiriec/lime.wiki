@@ -1,9 +1,9 @@
 This article is a stub and is based on the discussion in [#119](https://github.com/limetext/lime/issues/119)!
 ### NB: gopy currently fails very badly on Windows, so do *NOT* expect to have working or even fully built code after following these instructions. We are working on solutions.
 
-TODO: all of this installation is quite polluting. It should be possible to keep it all in one directory, and use bat files to set correct paths and variables etc before building.
-TODO? Explain why glib and glib-dev are needed?
-TODO: It should be possible to build in 64 bit at a later time, but first priority is getting 32 bit build working. Qt5 could be skipped altogether, it's also possible to use a prebuilt qt5 binary for 64 bits and mingw-64 has been used successfully to build other go projects that interface with C libraries.
+* TODO: all of this installation is quite polluting. It should be possible to keep it all in one directory, and use bat files to set correct paths and variables etc before building.
+* TODO? Explain why glib and glib-dev are needed?
+* TODO: It should be possible to build in 64 bit at a later time, but first priority is getting 32 bit build working. Qt5 could be skipped altogether, it's also possible to use a prebuilt qt5 binary for 64 bits and mingw-64 has been used successfully to build other go projects that interface with C libraries.
  
 Building on windows requires mingw, currently it is only possible to use 32 bit version of mingw for qt5, so for now we are confined to 32 bit setup, even on 64 bit Windows.
 
