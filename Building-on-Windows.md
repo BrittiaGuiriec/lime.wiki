@@ -84,7 +84,7 @@ import "C"
 ```bat
 mkdir %GOROOT%\lime-build
 ```
-- create set_env_vars.bat file in the newly created directory
+- create the following file and name it set_env_vars.bat in the newly created directory
 ```bat
 set GOPATH=%GOROOT%\lime-build
 set GOARCH=386
