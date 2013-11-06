@@ -51,6 +51,8 @@ $ make install
 
 Change cgo.go (lime/3rdparty/libs/gopy/lib/cgo.go)
 ------
+TODO: Supposedly it's possible to have flags per architecture in ````#cgo```` directives. This would simplify the build
+
 ```Go
 package py
 
