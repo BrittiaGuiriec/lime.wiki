@@ -24,9 +24,9 @@ install libffi in msys terminal and mount c:/mingw32 /mingw
     make install
 
 change cgo.go:
-
+````
 // #cgo CFLAGS: -Ic:/python33/include
 // #cgo LDFLAGS: -Lc:/Python33/libs -Lc:/mingw/lib -ldl -lpython33
 // #cgo pkg-config: libffi
-
+````
 run go test from gopy as stated in regular build instructions.
