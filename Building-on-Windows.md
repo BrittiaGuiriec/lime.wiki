@@ -71,7 +71,14 @@ import "C"
 - Python3
 	- use regular Python3, 32 bit version as stated above
 - Oniguruma
-	- YTBD
+	- Download onig-5.9.5.tar.gz from http://www.geocities.jp/kosako3/oniguruma/archive/onig-5.9.5.tar.gz
+	- Start msys shell(usually located at C:\MinGW\msys\1.0\msys.bat)and run:
+```sh
+$ mount c:/mingw32 /mingw   # if this is not mounted before
+$ ./configure --prefix=/mingw
+$ make
+$ make install
+```
 - qt5 (Skip this!) (this is way, way broken at the moment, don't even try it unless you want to fix it)(the windows build is also so far from being functional that this is not even a consideration yet)
 	- Follow the instructions at [go-qt5](https://github.com/salviati/go-qt5)
    
