@@ -1,0 +1,13 @@
+- ☑ 100% Open source
+- ☑ Compatible with Textmate color schemes (which is what ST is using)
+- ☑ Compatible with Textmate syntax definitions (which again is what ST is using)
+- ☐ Compatible with Textmate snippets
+- ☑ Compatible with Sublime Text’s [python plugin API](https://github.com/limetext/lime/issues?direction=desc&labels=python_api). I’ll probably never implement this 100%, only the api bits I need for the plugins I use.
+- ☑ Compatible with Sublime Text’s keybindings and settings (think most of it is working)
+- ☐ Compatible with Sublime Text snippets
+- ☐ Sublime Text’s [Goto anything panel](https://github.com/limetext/lime/issues?direction=desc&labels=goto)
+- ☑ Multiple cursors
+- ☑ Regression tests (Programming in [Go](http://golang.org) makes it trivial and even fun to write them ;))
+- ☐ Support for plugging in a custom parser for more advanced syntax highlighting.
+- ☐ Terminal UI (*Maybe* I’ll work on a simple non-terminal UI at some point)
+- ☐ Cross platform (It appears to be compiling and running on OSX and Linux last I tried, but needs further validation.)
