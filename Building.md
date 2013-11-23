@@ -1,0 +1,42 @@
+* [[Building-on-Windows]]
+* [[Building-on-MAC-OS-X-10.9--Mavericks]]
+
+### Install required components
+
+- [cmake](http://cmake.org/)
+- Some form of build system that cmake can create a build system for (ninja, make, visual studio)
+- Git
+- Mercurial
+- Other required components will be downloaded as needed
+
+### Download the needed repositories
+
+	mkdir -p code/go/src
+	cd code/go/src
+	git clone --recursive https://github.com/limetext/lime.git lime
+
+### Compile lime
+
+	mkdir code/go/src/lime/build2
+	cd code/go/src/lime/build2
+	cmake ..  # or use the cmake gui to create a build system suitable for you
+	make      # presuming you told cmake to generate makefiles
+	make test # To run all tests
+
+Done!
+
+# To use termbox frontend
+
+	cd code/go/src/lime/build2
+	make termbox # again presuming using a makefile based cmake target
+	cd ../frontend/termbox
+	./termbox
+
+Press Ctrl+Q to exit.
+
+# To use qt5 frontend
+
+It's broken, don't.
+
+	cd ../frontend/qt5
+	go run main.go
