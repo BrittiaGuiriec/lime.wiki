@@ -1,4 +1,4 @@
-before you can build on mavericks as explained in the README.md you need to do some additional work. 
+before you can build on mavericks as explained at the [[Building]] page you need to do some additional work. 
 
 (please help updating this page)
 
@@ -24,4 +24,4 @@ before you can build on mavericks as explained in the README.md you need to do s
 > export CXX=g++-4.7
 
 
-follow README.md :
+back to [[Building]]
