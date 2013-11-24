@@ -1,5 +1,7 @@
 before you can build on mavericks as explained at the [[Building]] page you need to do some additional work. 
 
+This is just a workaround. See [Issue 140](https://github.com/limetext/lime/issues/140)!
+
 (please help updating this page)
 
 ### brew
