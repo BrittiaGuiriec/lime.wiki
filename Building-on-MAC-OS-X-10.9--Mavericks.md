@@ -2,9 +2,10 @@ before you can build on mavericks as explained at the [[Building]] page you need
 
 (please help updating this page)
 
-(how to get brew link)
-
 ### brew
+
+Brew is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Brew.
+
 (clang and termbox issues - generate error again and put it here)
 
 	brew install gcc47 --enable-cxx
