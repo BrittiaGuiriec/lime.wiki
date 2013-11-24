@@ -16,7 +16,7 @@ before you can build on mavericks as explained at the [[Building]] page you need
 	brew install go
 
 ### paths and versions
-	export GOPATH=/\<your>/\<path>/code/go
+	export GOPATH=/<your>/<path>/code/go
 	export CC=gcc-4.7
 	export CXX=g++-4.7
 
