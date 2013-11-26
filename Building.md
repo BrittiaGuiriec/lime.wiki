@@ -17,8 +17,7 @@
 
 ### Compile lime
 
-	mkdir code/go/src/lime/build2
-	cd code/go/src/lime/build2
+	cd code/go/src/lime/build
 	cmake ..  # or use the cmake gui to create a build system suitable for you
 	make      # presuming you told cmake to generate makefiles
 	make test # To run all tests
