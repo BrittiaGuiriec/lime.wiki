@@ -26,7 +26,7 @@ Done!
 
 # To use termbox frontend
 
-	cd code/go/src/lime/build2
+	cd code/go/src/lime/build
 	make termbox # again presuming using a makefile based cmake target
 	cd ../frontend/termbox
 	./termbox
