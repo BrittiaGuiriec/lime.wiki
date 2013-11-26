@@ -1,5 +1,5 @@
 * [[Building-on-Windows]]
-* [[Building-on-MAC-OS-X-10.9--Mavericks]]
+* [[Building-on-Mac-OS-X-10.9--Mavericks]]
 
 ### Install required components
 
