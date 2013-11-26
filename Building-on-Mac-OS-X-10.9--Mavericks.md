@@ -10,7 +10,7 @@ Brew is a package manager for OS X. [This page](https://github.com/mxcl/homebrew
 
 **go version**
 
-It seems make does not install go on MAC!
+It seems make does not install go on Mac!
 
 	brew install go --devel
 
