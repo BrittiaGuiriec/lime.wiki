@@ -15,6 +15,9 @@
 	cd code/go/src
 	git clone --recursive https://github.com/limetext/lime.git lime
 
+*__IMPORTANT__: Make sure to use `--recursive`, otherwise building fails
+                with `undefined: rubex.Regexp`.*
+
 ### Compile lime
 
 	cd code/go/src/lime/build
