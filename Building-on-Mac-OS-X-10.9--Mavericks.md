@@ -12,9 +12,9 @@ Brew is a package manager for OS X. [This page](https://github.com/mxcl/homebrew
 
 It seems make does not install go on Mac!
 
-	brew install go --devel
+	brew install go
 
-This will install go version 1.2rc* (1.2rc5 at the moment this was written)!
+This will install go version 1.2.
 
 ### export gopath
 	export GOPATH=/<your>/<path>/code/go
