@@ -36,9 +36,9 @@ Done!
 
 Press Ctrl+Q to exit.
 
-# To use qt5 frontend
+# To use qml frontend
 
-It's broken, don't.
+Presuming [qml](https://github.com/niemeyer/qml/#installation) is already installed:
 
-	cd ../frontend/qt5
+	cd ../frontend/qml
 	go run main.go
