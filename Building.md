@@ -15,8 +15,11 @@
 	cd code/go/src
 	git clone --recursive https://github.com/limetext/lime.git lime
 
-*__IMPORTANT__: Make sure to use `--recursive`, otherwise building fails
-                with `undefined: rubex.Regexp`.*
+__IMPORTANT__:
+  1. The `src` directory is necessary (as part of the GOPATH, see
+     [GOPATH](https://code.google.com/p/go-wiki/wiki/GOPATH)).
+  2. Make sure to use `--recursive`, otherwise building fails
+     with `undefined: rubex.Regexp`.
 
 ### Compile lime
 
