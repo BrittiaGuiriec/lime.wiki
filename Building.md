@@ -32,6 +32,16 @@ __IMPORTANT__:
 
 Done!
 
+### Common build errors and solutions
+#### /xxx/github.com/quarnster/util/text/settings.go:69: method s.onChange is not an expression, must be called
+You are building using Go 1.0, please update to the newest Go release.
+
+#### clang: error: argument unused during compilation: '-fno-eliminate-unused-debug-types'
+You are using a version of Go < 1.2. Please update to the newest Go release. If you have a proper gcc installed (not just an alias for clang), you can also try setting the environment variable ```CC``` to ```gcc```.
+
+#### ../backend/textmate/language.go:26: undefined: rubex.Regexp
+You didn't do a recursive clone or the recursive clone failed. Please ```rm -rf $GOPATH/src/lime``` and start again from the beginning.
+
 # To use termbox frontend
 
 	cd code/go/src/lime/build
