@@ -8,6 +8,7 @@
 - Git
 - Mercurial
 - Other required components will be downloaded as needed
+- Ideally you should have Go 1.2 installed and some familiarity with writing code in Go. The build system *can* in some instances download and install go if an installation isn't found, it will not however detect that any existing go installation is up to date. At the time of writing this Go version 1.1 is required, but this might be bumped up to a later Go release if new features are used.
 
 ### Download the needed repositories
 
