@@ -11,8 +11,9 @@
 
 ### Download the needed repositories
 
-	mkdir -p code/go/src
-	cd code/go/src
+	export GOPATH=$HOME/code/go
+	mkdir -p $GOPATH/src
+	cd $GOPATH/src
 	git clone --recursive https://github.com/limetext/lime.git lime
 
 __IMPORTANT__:
