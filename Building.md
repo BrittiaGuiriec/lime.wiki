@@ -25,7 +25,7 @@ __IMPORTANT__:
 
 ### Compile lime
 
-	cd code/go/src/lime/build
+	cd $GOPATH/src/lime/build
 	cmake ..  # or use the cmake gui to create a build system suitable for you
 	make      # presuming you told cmake to generate makefiles
 	make test # To run all tests
@@ -44,7 +44,7 @@ You didn't do a recursive clone or the recursive clone failed. Please ```rm -rf 
 
 # To use termbox frontend
 
-	cd code/go/src/lime/build
+	cd $GOPATH/src/lime/build
 	make termbox # again presuming using a makefile based cmake target
 	cd ../frontend/termbox
 	./termbox
