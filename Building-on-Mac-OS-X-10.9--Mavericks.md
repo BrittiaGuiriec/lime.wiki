@@ -1,8 +1,7 @@
-before you can build on mavericks as explained at the [[Building]] page you need to do some additional work. 
+The only difference to the [[Building]] description seems to be that Mac OS X 10.9 
+need go 1.2.
 
-See [Issue 140](https://github.com/limetext/lime/issues/140)!
-
-(please help updating this page)
+The easy way is to use [Homebrew](http://brew.sh/)
 
 ### brew
 
@@ -10,13 +9,8 @@ Brew is a package manager for OS X. [This page](https://github.com/mxcl/homebrew
 
 **go version**
 
-It seems make does not install go on Mac!
-
 	brew install go
 
 This will install go version 1.2.
-
-### export gopath
-	export GOPATH=/<your>/<path>/code/go
 
 back to [[Building]]
