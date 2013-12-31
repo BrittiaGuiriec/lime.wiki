@@ -1,5 +1,5 @@
 The only difference to the [[Building]] description seems to be that Mac OS X 10.9 
-need go 1.2.
+needs go 1.2.
 
 The easy way is to use [Homebrew](http://brew.sh/)
 
