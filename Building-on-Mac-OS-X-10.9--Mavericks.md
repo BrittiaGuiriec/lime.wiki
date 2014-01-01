@@ -9,7 +9,7 @@ You will need to install the following.
 * [cmake](http://www.cmake.org/).  
 * [mercurial](http://mercurial.selenic.com/)
 
-We can do both with one command after brew has been installed and working.
+We can install all packages with one command (*after brew has been installed and working of course*).
 ```
 $ brew install go cmake mercurial
 ```
