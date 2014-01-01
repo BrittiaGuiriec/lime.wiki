@@ -22,6 +22,10 @@ __IMPORTANT__:
      [GOPATH](https://code.google.com/p/go-wiki/wiki/GOPATH)).
   2. Make sure to use `--recursive`, otherwise building fails
      with `undefined: rubex.Regexp`.
+  3. If you have your PYTHONPATH environment variable set. Unset it before building.
+     ```
+     $ unset PYTHONPATH
+     ```
 
 ### Compile lime
 
