@@ -1,16 +1,14 @@
-The only difference to the [[Building]] description seems to be that Mac OS X 10.9 
-needs go 1.2.
+There are a couple of dependencies required to build Lime on OS X.
 
-The easy way is to use [Homebrew](http://brew.sh/)
+## brew
+Homebrew (often referred as just brew to resemble it's command) is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Homebrew.  Make sure to run 'brew doctor' before installing anything.
 
-### brew
+## Installing dependencies
+You will need to install [go](http://golang.org/), the language that Lime is written in and you will also need [cmake](http://www.cmake.org/).  
 
-Brew is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Brew.
+We can do both with one command after brew has been installed and working.
+```
+$ brew install go cmake
+```
 
-**go version**
-
-	brew install go
-
-This will install go version 1.2.
-
-back to [[Building]]
+All external dependencies are now installed.  Continue to the instructions on the [[Building]] page.
