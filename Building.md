@@ -1,5 +1,6 @@
 * [[Building-on-Windows]]
 * [[Building-on-Mac-OS-X-10.9--Mavericks]]
+* [[Building-on-Vagrant]]
 
 ### Install required components
 
