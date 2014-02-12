@@ -1,7 +1,7 @@
 There are a couple of dependencies required to build Lime on OS X.
 
 ## brew
-Homebrew (often referred as just brew to resemble it's command) is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Homebrew.  Make sure to run 'brew doctor' before installing anything.
+Homebrew (often referred as just brew to resemble its command) is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Homebrew.  Make sure to run 'brew doctor' before installing anything.
 
 ## Installing dependencies
 You will need to install the following. 
