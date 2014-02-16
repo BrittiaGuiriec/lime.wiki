@@ -13,6 +13,11 @@
 
 	go get github.com/limetext/lime/frontend/termbox
 
+### Make sure it works as expected
+
+	go test github.com/limetext/lime/backend/...
+	go test github.com/limetext/lime/frontend/termbox/...
+
 ### Common build errors and solutions
 #### /xxx/github.com/quarnster/util/text/settings.go:69: method s.onChange is not an expression, must be called
 You are building using Go 1.0, please update to the newest Go release.
