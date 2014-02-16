@@ -10,7 +10,7 @@ You will need to install the following.
 
 We can install all packages with one command (*after brew has been installed and working of course*).
 ```
-$ brew install go cmake mercurial
+$ brew install go mercurial python3 oniguruma
 ```
 
 All external dependencies are now installed.  Continue to the instructions on the [[Building]] page.
