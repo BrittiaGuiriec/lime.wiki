@@ -6,7 +6,6 @@ Homebrew (often referred as just brew to resemble its command) is a package mana
 ## Installing dependencies
 You will need to install the following. 
 * [go](http://golang.org/), the language that Lime is written
-* [cmake](http://www.cmake.org/).  
 * [mercurial](http://mercurial.selenic.com/)
 
 We can install all packages with one command (*after brew has been installed and working of course*).
