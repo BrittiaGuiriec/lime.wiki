@@ -9,4 +9,9 @@ We can install all packages with one command (*after brew has been installed and
 $ brew install go mercurial python3 oniguruma
 ```
 
+Before building you will need to add the python3 path to your PKG_CONFIG_PATH.
+```
+$ export PKG_CONFIG_PATH=/usr/local/Cellar/python3/3.3.4/Frameworks/Python.framework/Versions/3.3/lib/pkgconfig/
+````
+
 All external dependencies are now installed.  Continue to the instructions on the [[Building]] page.
