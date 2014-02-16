@@ -8,7 +8,6 @@
 - Oniguruma
 - Git
 - Mercurial
-- Other required components will be downloaded as needed
 - Go 1.2 installed and some familiarity with writing code in Go.
 
 ### Download the needed repositories
