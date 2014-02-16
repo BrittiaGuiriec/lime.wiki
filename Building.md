@@ -4,6 +4,8 @@
 
 ### Install required components
 
+- Python 3.3
+- Oniguruma
 - Git
 - Mercurial
 - Other required components will be downloaded as needed
