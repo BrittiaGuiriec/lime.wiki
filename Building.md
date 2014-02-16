@@ -12,12 +12,23 @@
 
 ### Download the needed repositories
 
-	go get github.com/limetext/lime/frontend/termbox
+```
+go get github.com/limetext/lime/frontend/termbox
+```
+
+We also need to init and update all submodules which isn't done automatically by go get.
+```
+cd $GOPATH/github.com/limetext/lime
+git submodule init
+git submodule update
+```
 
 ### Make sure it works as expected
 
-	go test github.com/limetext/lime/backend/...
-	go test github.com/limetext/lime/frontend/termbox/...
+```
+go test github.com/limetext/lime/backend/...
+go test github.com/limetext/lime/frontend/termbox/...
+```
 
 ### Common build errors and solutions
 #### /xxx/github.com/quarnster/util/text/settings.go:69: method s.onChange is not an expression, must be called
@@ -28,9 +39,11 @@ You are using a version of Go < 1.2. Please update to the newest Go release. If 
 
 # To use termbox frontend
 
-	cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
-	go build
-	./termbox
+```
+cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
+go build
+./termbox
+````
 
 Press Ctrl+Q to exit.
 
@@ -38,5 +51,7 @@ Press Ctrl+Q to exit.
 
 Presuming [qml](https://github.com/niemeyer/qml/#installation) is already installed:
 
-	cd ../frontend/qml
-	go run main.go
+```
+cd ../frontend/qml
+go run main.go
+```
