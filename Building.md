@@ -18,7 +18,7 @@ go get github.com/limetext/lime/frontend/termbox
 
 We also need to init and update all submodules which isn't done automatically by go get.
 ```
-cd $GOPATH/github.com/limetext/lime
+cd $GOPATH/src/github.com/limetext/lime
 git submodule init
 git submodule update
 ```
