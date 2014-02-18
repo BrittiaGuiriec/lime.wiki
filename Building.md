@@ -8,7 +8,7 @@
 - Oniguruma
 - Git
 - Mercurial
-- Go 1.2 installed and some familiarity with writing code in Go.
+- Go 1.2 installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
 
 ### Download the needed repositories
 
@@ -52,6 +52,7 @@ Press Ctrl+Q to exit.
 Presuming [qml](https://github.com/niemeyer/qml/#installation) is already installed:
 
 ```
-cd ../frontend/qml
-go run main.go
+cd $GOPATH/src/github.com/limetext/lime/frontend/qml
+go build
+./qml
 ```
