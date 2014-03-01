@@ -9,5 +9,8 @@
 - ☑ Multiple cursors
 - ☑ Regression tests (Programming in [Go](http://golang.org) makes it trivial and even fun to write them ;))
 - ☐ Support for plugging in a custom parser for more advanced syntax highlighting.
-- ☐ Terminal UI (*Maybe* I’ll work on a simple non-terminal UI at some point)
-- ☐ Cross platform (It appears to be compiling and running on OSX and Linux last I tried, but needs further validation.)
+- ☐ Clear frontend/backend separation
+- ☑ Modular design (it should be possible to compile without python support for example)
+- ☐ Terminal frontend UI (A custom [termbox-go](https://github.com/limetext/termbox-go) for 256 color mode used currently)
+- ☐ Qt UI (via [qml](https://github.com/niemeyer/qml))
+- ☑ Cross platform (It appears to be compiling and running on OSX and Linux last I tried, but needs further validation.)
