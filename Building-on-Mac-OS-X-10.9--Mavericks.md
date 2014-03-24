@@ -6,7 +6,7 @@ Homebrew (often referred as just brew to resemble its command) is a package mana
 ## Installing dependencies
 We can install all packages with one command (*after brew has been installed and working of course*). 
 ```
-$ brew install go mercurial python3 oniguruma
+$ brew install go mercurial oniguruma https://raw.githubusercontent.com/Homebrew/homebrew/fedb343ec37249200232766bf7c9c57ce865b751/Library/Formula/python3.rb
 ```
 
 Before building you will need to add the python3 path to your PKG_CONFIG_PATH.
