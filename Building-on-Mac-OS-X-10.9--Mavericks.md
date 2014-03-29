@@ -8,6 +8,11 @@ We can install all packages with one command (*after brew has been installed and
 ```
 $ brew install go mercurial oniguruma https://raw.githubusercontent.com/Homebrew/homebrew/fedb343ec37249200232766bf7c9c57ce865b751/Library/Formula/python3.rb
 ```
+This always go wrong  when python3.rb is executed. Maybe download dmg a better choice. 
+for osx 10.6 or later
+$ wget https://www.python.org/ftp/python/3.3.3/python-3.3.3-macosx10.6.dmg 
+for osx 10.5 or later 
+$ wget https://www.python.org/ftp/python/3.3.3/python-3.3.3-macosx10.5.dmg
 
 Before building you will need to add the python3 path to your PKG_CONFIG_PATH.
 ```
