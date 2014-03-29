@@ -10,11 +10,13 @@ $ brew install go mercurial oniguruma https://raw.githubusercontent.com/Homebrew
 ```
 This always goes wrong  when python3.rb is executed. Maybe downloading dmg a better choice. 
 for osx 10.6 or later
+```
 $ wget https://www.python.org/ftp/python/3.3.3/python-3.3.3-macosx10.6.dmg 
-
+```
 for osx 10.5 or later 
+```
 $ wget https://www.python.org/ftp/python/3.3.3/python-3.3.3-macosx10.5.dmg
-
+```
 Before building you will need to add the python3 path to your PKG_CONFIG_PATH.
 ```
 $ export PKG_CONFIG_PATH=$(brew --prefix python3)/Frameworks/Python.framework/Versions/3.3/lib/pkgconfig
