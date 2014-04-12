@@ -7,7 +7,7 @@ This article is a stub and is based on the discussion in [#119](https://github.c
  
 Building on windows requires mingw, currently it is only possible to use 32 bit version of mingw for qt5, so for now we are confined to 32 bit setup, even on 64 bit Windows.
 
-MingW
+MinGW
 -----
 * install mingw32/msys mingw32(because qt5 for mingw only has 32bit): http://sourceforge.net/projects/mingw/files/latest/download
 
