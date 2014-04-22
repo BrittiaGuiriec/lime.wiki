@@ -37,6 +37,9 @@ You are building using Go 1.0, please update to the newest Go release.
 #### clang: error: argument unused during compilation: '-fno-eliminate-unused-debug-types'
 You are using a version of Go < 1.2. Please update to the newest Go release. If you have a proper gcc installed (not just an alias for clang), you can also try setting the environment variable ```CC``` to ```gcc```.
 
+#### Package oniguruma was not found in the pkg-config search path.
+On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory
+
 # To use termbox frontend
 
 ```
