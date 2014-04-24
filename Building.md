@@ -53,6 +53,7 @@ Press Ctrl+Q to exit.
 # To use qml frontend
 
 Presuming [qml](https://github.com/niemeyer/qml/#installation) is already installed:
+
 On Ubuntu Saucy, you have to download [QT 5.2](http://download.qt-project.org/development_releases/qt/5.2/5.2.0-beta1/), and ``` export LIBRARY_PATH=/your/installation/location```.
 
 ```
