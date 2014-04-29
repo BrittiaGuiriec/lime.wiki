@@ -1,16 +1,16 @@
-- ☑ 100% Open source
-- ☑ Compatible with Textmate color schemes (which is what ST is using)
-- ☑ Compatible with Textmate syntax definitions (which again is what ST is using)
-- ☐ Compatible with Textmate snippets
-- ☑ Compatible with Sublime Text’s [python plugin API](https://github.com/limetext/lime/issues?direction=desc&labels=python_api). I’ll probably never implement this 100%, only the api bits I need for the plugins I use.
-- ☑ Compatible with Sublime Text’s keybindings and settings (think most of it is working)
-- ☐ Compatible with Sublime Text snippets
-- ☐ Sublime Text’s [Goto anything panel](https://github.com/limetext/lime/issues?direction=desc&labels=goto)
-- ☑ Multiple cursors
-- ☑ Regression tests (Programming in [Go](http://golang.org) makes it trivial and even fun to write them ;))
-- ☐ Support for plugging in a custom parser for more advanced syntax highlighting.
-- ☐ Clear frontend/backend separation
-- ☑ Modular design (it should be possible to compile without python support for example)
-- ☐ Terminal frontend UI (A custom [termbox-go](https://github.com/limetext/termbox-go) for 256 color mode used currently)
-- ☐ Qt UI (via [qml](https://github.com/niemeyer/qml))
-- ☑ Cross platform (It appears to be compiling and running on OSX and Linux last I tried, but needs further validation.)
+- [x] 100% Open source
+- [x] Compatible with Textmate color schemes (which is what ST is using)
+- [x] Compatible with Textmate syntax definitions (which again is what ST is using)
+- [ ] Compatible with Textmate snippets
+- [x] Compatible with Sublime Text’s [python plugin API](https://github.com/limetext/lime/issues?direction=desc&labels=python_api). I’ll probably never implement this 100%, only the api bits I need for the plugins I use.
+- [x] Compatible with Sublime Text’s keybindings and settings (think most of it is working)
+- [ ] Compatible with Sublime Text snippets
+- [ ] Sublime Text’s [Goto anything panel](https://github.com/limetext/lime/issues?direction=desc&labels=goto)
+- [x] Multiple cursors
+- [x] Regression tests (Programming in [Go](http://golang.org) makes it trivial and even fun to write them ;))
+- [ ] Support for plugging in a custom parser for more advanced syntax highlighting.
+- [ ] Clear frontend/backend separation
+- [x] Modular design (it should be possible to compile without python support for example)
+- [ ] Terminal frontend UI (A custom [termbox-go](https://github.com/limetext/termbox-go) for 256 color mode used currently)
+- [ ] Qt UI (via [qml](https://github.com/niemeyer/qml))
+- [x] Cross platform (It appears to be compiling and running on OSX and Linux last I tried, but needs further validation.)
