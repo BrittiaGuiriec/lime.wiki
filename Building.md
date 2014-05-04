@@ -16,6 +16,13 @@
 go get github.com/limetext/lime/frontend/termbox
 ```
 
+If you have various other go code on your machine, it's possible that your local code of those libraries are stale and need to be updated. In that instance you can run the following command that will update all dependencies:
+```
+go get -u github.com/limetext/lime/frontend/termbox
+```
+
+
+
 We also need to init and update all submodules which isn't done automatically by go get.
 ```
 cd $GOPATH/src/github.com/limetext/lime
