@@ -46,6 +46,14 @@ You are using a version of Go < 1.2. Please update to the newest Go release. If 
 #### Package oniguruma was not found in the pkg-config search path.
 On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory
 
+#### Package python3.3 was not found in the pkg-config search path.
+On Ubuntu: 
+```
+sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo apt-get update
+sudo apt-get install python3.3 python3.3-dev
+```
+
 # To use termbox frontend
 
 ```
