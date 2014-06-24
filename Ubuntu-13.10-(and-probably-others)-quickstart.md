@@ -1,4 +1,4 @@
-For completeness/ubuntu-based convenience sake, here's a quickstart to getting developing on ubuntu from a virgin install. 
+For completeness/ubuntu-based convenience sake, here's a quickstart to getting developing on ubuntu under the assumption you do not have any go tools installed already. 
 
 ```
 wget http://golang.org/dl/go1.3.linux-amd64.tar.gz
