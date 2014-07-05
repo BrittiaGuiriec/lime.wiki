@@ -1,4 +1,4 @@
-**Note:** I was not able to make it working with go 1.3 from debian package or golang.org tar.gz.
+**Note:** I was not able to make it working with go 1.3 from debian package or go1.3.linux-amd64.tar.gz.
 Prepare directory and install go 1.2.2:
 ```
 export LIMETEXT_DIRECTORY=$HOME/limetext
