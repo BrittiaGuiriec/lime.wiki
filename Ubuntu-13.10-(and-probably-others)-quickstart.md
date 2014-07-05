@@ -21,7 +21,7 @@ sudo wget https://raw.githubusercontent.com/limetext/rubex/master/oniguruma.pc /
 Now the app itself and the submodules:
 ```
 cd ~src/gospace
-git clone git@github.com:limetext/lime.git
+git clone https://github.com/limetext/lime.git
 cd lime
 go get github.com/limetext/lime/frontend/termbox
 cd $GOPATH/src/github.com/limetext/lime
