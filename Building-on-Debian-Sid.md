@@ -24,6 +24,6 @@ For qml frontend:
 ```
 sudo apt-get install qml-module-qtgraphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev // some dependencies could be missing
 go get github.com/limetext/lime/frontend/qml
-cd $LIMETEXT/src/github.com/limetext/lime/frontend/qml
-$LIMETEXT/bin/qml
+cd $LIMETEXT_DIRECTORY/src/github.com/limetext/lime/frontend/qml
+$LIMETEXT_DIRECTORY/bin/qml
 ```
