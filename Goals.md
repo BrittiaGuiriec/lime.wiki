@@ -5,7 +5,7 @@
 - [x] Compatible with Sublime Text’s [python plugin API](https://github.com/limetext/lime/issues?direction=desc&labels=python_api). I’ll probably never implement this 100%, only the api bits I need for the plugins I use.
 - [x] Compatible with Sublime Text’s keybindings and settings (think most of it is working)
 - [ ] Compatible with Sublime Text snippets
-- [ ] Sublime Text’s [Goto anything panel](https://github.com/limetext/lime/issues?direction=desc&labels=goto)
+- [] Sublime Text’s [Goto anything panel](https://github.com/limetext/lime/issues?direction=desc&labels=goto)
 - [x] Multiple cursors
 - [x] Regression tests (Programming in [Go](http://golang.org) makes it trivial and even fun to write them ;))
 - [ ] Support for plugging in a custom parser for more advanced syntax highlighting.
