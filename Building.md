@@ -6,11 +6,11 @@
 
 ### Install required components
 
-- Python 3.3
+- Python 3.4
 - Oniguruma
 - Git
 - Mercurial
-- Go 1.2 installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
+- Go 1.2 (1.3.1+ should also be fine) installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
 
 ### Download the needed repositories
 
@@ -48,13 +48,17 @@ You are using a version of Go < 1.2. Please update to the newest Go release. If 
 #### Package oniguruma was not found in the pkg-config search path.
 On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory
 
-#### Package python3.3 was not found in the pkg-config search path.
+#### Package python3.4 was not found in the pkg-config search path.
 On Ubuntu: 
 ```
 sudo add-apt-repository ppa:fkrull/deadsnakes
 sudo apt-get update
-sudo apt-get install python3.3 python3.3-dev
+sudo apt-get install python3.4 python3.4-dev
 ```
+
+#### inconsistent definitions for C.PyLong_AsLong or similar
+
+Try updating to Go 1.3.1.
 
 # To use termbox frontend
 
