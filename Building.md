@@ -1,6 +1,7 @@
 * [[Building-on-Windows]]
 * [[Building-on-Mac-OS-X-10.9--Mavericks]]
 * [[Building-on-Vagrant]]
+* [[Building-on-Ubuntu-14.04]]
 * [Building-from-clean-Ubuntu-13.10](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
 * [[Building-on-Debian-Sid]]
 
