@@ -46,7 +46,11 @@ You are building using Go 1.0, please update to the newest Go release.
 You are using a version of Go < 1.2. Please update to the newest Go release. If you have a proper gcc installed (not just an alias for clang), you can also try setting the environment variable ```CC``` to ```gcc```.
 
 #### Package oniguruma was not found in the pkg-config search path.
-On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory
+On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory. Or alternatively, export ```PKG_CONFIG_PATH``` before running ```go get```:
+
+```
+export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex
+```
 
 #### Package python3.4 was not found in the pkg-config search path.
 On Ubuntu: 
