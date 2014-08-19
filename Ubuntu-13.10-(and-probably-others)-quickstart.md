@@ -9,6 +9,8 @@ Add the following to your `~/.zshrc` or `~/.bashrc` or whatever shell you use
 ```
 export GOPATH=~/src/gospace
 export PATH=~/src/gospace/bin:$PATH
+
+After you add them, you should shut down the console(make this configuration take effect) and restart a new console.
 ```
 Run the following to get the dependencies for developing lime:
 ```
