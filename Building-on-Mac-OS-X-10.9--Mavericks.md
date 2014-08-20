@@ -13,7 +13,7 @@ for osx 10.6 or later
 ```
 $ wget https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.6.dmg 
 ```
-for osx 10.5 or later 
+for osx 10.5
 ```
 $ wget https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.5.dmg
 ```
