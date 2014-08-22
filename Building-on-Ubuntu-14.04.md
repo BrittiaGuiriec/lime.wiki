@@ -1,3 +1,18 @@
+# Base dependencies
+
+| Dependency | Python 3.4                     | Oniguruma            | Git | Mercurial | Go 1.2 |
+|------------|--------------------------------|----------------------|-----|-----------|--------|
+| Command    | `sudo apt-get install python3.4` | `libonig2 libonig-dev` | `git` |mercurial      | `golang` |
+
+### Downloading backend and setting up environment
+
+Backend will be automatically downloaded as frontend's dependency. 
+
+```
+export GOPATH=~/golang
+```
+Dependencies will be downloaded to this folder (see `PKG_CONFIG_PATH` later). 
+
 # Building command-line frontend: termbox
 
 Install required libraries
@@ -9,7 +24,7 @@ Download termbox
 ```
 export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex  
 go get -u github.com/limetext/lime/frontend/termbox  
-cd $GOPATH/src/github.com/limetext/lime  
+cd $GOPATH/src/github.com/limetext/lime
 git submodule update --init
 ```
 
@@ -28,7 +43,7 @@ sudo apt-get install libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-privat
 
 Download qml
 ```
-export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex  
+export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex 
 go get -u github.com/limetext/lime/frontend/qml  
 cd $GOPATH/src/github.com/limetext/lime  
 git submodule update --init
