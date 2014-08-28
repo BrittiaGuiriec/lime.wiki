@@ -31,7 +31,8 @@ git submodule update --init
 Build and run termbox
 ```
 cd $GOPATH/src/github.com/limetext/lime/frontend/termbox  
-go run main.go
+go build
+./termbox main.go
 ```
 
 # Building QML frontend: qml
