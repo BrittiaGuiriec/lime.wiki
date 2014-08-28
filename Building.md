@@ -70,7 +70,7 @@ Try updating to Go 1.3.1.
 ```
 cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
 go build
-./termbox
+./termbox main.go
 ````
 
 Press Ctrl+Q to exit.
