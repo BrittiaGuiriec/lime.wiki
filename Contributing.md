@@ -1,5 +1,9 @@
 We are always thrilled to receive pull requests, and do our best to process them as fast as possible. Not sure if that typo is worth a pull request? Do it! We will appreciate it.
 
+# Preparations
+
+The [[Forking]] page contains some useful information.
+
 # Easy fix label
 
 Where is a good place to start? We have created an [easy fix](https://github.com/limetext/lime/labels/easy%20fix) label so you can find easy issues to start with.
