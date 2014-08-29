@@ -22,7 +22,7 @@ git push fork
 * Then you can open a pull request to Lime to get your code merged into the main repository.
 * To keep your fork in sync with the original lime repo, you essentially need to do:
 ```sh
-git pull origin
+git pull --rebase origin
 git push fork
 ```
 
