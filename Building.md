@@ -63,7 +63,7 @@ sudo apt-get install python3.4 python3.4-dev
 
 #### inconsistent definitions for C.PyLong_AsLong or similar
 
-Try updating to Go 1.3.1.
+Try updating to Go 1.3.3
 
 # To use termbox frontend
 
