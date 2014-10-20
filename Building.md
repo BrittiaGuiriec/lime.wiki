@@ -1,4 +1,5 @@
 ### Platform specific instructions
+* [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
 * [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
 * [Mac OS X (10.9 / Mavericks)](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X-10.9--Mavericks)
 * [Ubuntu (14.04)](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
