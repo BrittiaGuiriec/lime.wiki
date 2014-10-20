@@ -42,7 +42,7 @@ go test github.com/limetext/lime/frontend/termbox/...
 ```
 
 ### Common build errors and solutions
-#### /xxx/github.com/quarnster/util/text/settings.go:69: method s.onChange is not an expression, must be called
+#### /xxx/github.com/limetext/text/settings.go:69: method s.onChange is not an expression, must be called
 You are building using Go 1.0, please update to the newest Go release.
 
 #### clang: error: argument unused during compilation: '-fno-eliminate-unused-debug-types'
