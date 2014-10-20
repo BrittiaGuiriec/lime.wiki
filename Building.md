@@ -1,9 +1,10 @@
-* [[Building-on-Windows]]
-* [[Building-on-Mac-OS-X-10.9--Mavericks]]
-* [[Building-on-Vagrant]]
-* [[Building-on-Ubuntu-14.04]]
-* [Building-from-clean-Ubuntu-13.10](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
-* [[Building-on-Debian-Sid]]
+### Platform specific instructions
+* [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
+* [Mac OS X (10.9 / Mavericks)](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X-10.9--Mavericks)
+* [Ubuntu (14.04)](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
+* [Ubuntu (13.10)](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
+* [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
+* [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
 ### Install required components
 
