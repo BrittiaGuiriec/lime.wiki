@@ -88,3 +88,16 @@ cd $GOPATH/src/github.com/limetext/lime/frontend/qml
 go build
 ./qml
 ```
+
+# To use HTML frontend
+
+```
+cd $GOPATH/src/github.com/limetext/lime/frontend/html
+go run main.go
+```
+
+If you run into `cannot find package "code.google.com/p/go.net/websocket" in any of:`, you are missing the websocket module and have to install it.
+
+```
+go get code.google.com/p/go.net/websocket
+```
