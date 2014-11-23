@@ -9,9 +9,9 @@
 - `mercurial`
 - `python`
 
-#### From AUR
+#### From Community
 
-- [`oniguruma`](https://aur.archlinux.org/packages/oniguruma/)
+- `oniguruma`
 
 
 # Frontends
