@@ -12,10 +12,6 @@ echo "export GOPATH=$LIMETEXT_DIRECTORY" >> ~/.bashrc
 echo "export PATH=\$GOPATH/bin:\$GOROOT/bin:\$PATH" >> ~/.bashrc
 sudo apt-get install libonig-dev python3.4-dev
 go get github.com/limetext/lime/backend
-go get github.com/limetext/lime/frontend/termbox # it will fail, so apply https://gist.github.com/2d1e4c652b12e53b0f8c.git
-cd $LIMETEXT_DIRECTORY/src/github.com/limetext/gopy
-wget https://gist.github.com/damienrg/2d1e4c652b12e53b0f8c/raw/a8e6139f889eb0d9710e863e2dbc515bd790ac66/gopy-python3.4.patch -O gopy-python3.4.patch
-git apply gopy-python3.4.patch
 go get github.com/limetext/lime/frontend/termbox
 cd $LIMETEXT/src/github.com/limetext/lime
 git submodule update --init
