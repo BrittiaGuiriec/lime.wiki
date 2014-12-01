@@ -1,4 +1,4 @@
-**Note:** I was not able to make it working with go 1.3 from debian package or go1.3.linux-amd64.tar.gz.
+**Note:** I was not able to make it work with neither go 1.3 from Debian's package nor go1.3.linux-amd64.tar.gz.
 
 Installation of backend and termbox frontend:
 ```bash
