@@ -18,12 +18,12 @@
 ### Download the needed repositories
 
 ```
-go get github.com/limetext/lime/frontend/termbox
+go get github.com/limetext/lime/frontend/... 
 ```
 
 If you have various other go code on your machine, it's possible that your local code of those libraries are stale and need to be updated. In that instance you can run the following command that will update all dependencies:
 ```
-go get -u github.com/limetext/lime/frontend/termbox
+go get -u github.com/limetext/lime/frontend/...
 ```
 
 
@@ -37,8 +37,7 @@ git submodule update --init
 ### Make sure it works as expected
 
 ```
-go test github.com/limetext/lime/backend/...
-go test github.com/limetext/lime/frontend/termbox/...
+go test github.com/limetext/lime/backend/... github.com/limetext/lime/frontend/...
 ```
 
 ### Common build errors and solutions
