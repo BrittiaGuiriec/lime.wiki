@@ -2,7 +2,7 @@
 
 | Dependency | Python 3.4                     | Oniguruma            | Git | Mercurial | Go 1.2 |
 |------------|--------------------------------|----------------------|-----|-----------|--------|
-| Command    | `sudo apt-get install python3.4` | `libonig2 libonig-dev` | `git` |mercurial      | `golang` |
+| Command    | `sudo apt-get install python3.4 python3.4-dev` | `libonig2 libonig-dev` | `git` |mercurial      | `golang` |
 
 ### Downloading backend and setting up environment
 
