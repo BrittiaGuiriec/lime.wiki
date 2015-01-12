@@ -13,7 +13,7 @@
 - Oniguruma
 - Git
 - Mercurial
-- Go 1.3.3 installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
+- Go 1.4 installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
 
 ### Download the needed repositories
 
