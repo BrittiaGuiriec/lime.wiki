@@ -1,6 +1,6 @@
 # Base dependencies
 
-| Dependency | Python 3.4                     | Oniguruma            | Git | Mercurial | Go 1.2 |
+| Dependency | Python 3.4                     | Oniguruma            | Git | Mercurial | Go 1.4 |
 |------------|--------------------------------|----------------------|-----|-----------|--------|
 | Command    | `sudo apt-get install python3.4 python3.4-dev` | `libonig2 libonig-dev` | `git` |mercurial      | `golang` |
 
