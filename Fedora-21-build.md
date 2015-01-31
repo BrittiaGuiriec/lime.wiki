@@ -13,9 +13,7 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 ## Quick Script for Fedora21
 
 `#!/bin/sh
-
-`sudo yum install oniguruma-devel
-
+sudo yum install oniguruma-devel
 `#sudo yum install qt5-qtquick1-devel
 
 export GOROOT=$PWD/go
