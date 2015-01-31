@@ -8,7 +8,7 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 1. cd go/src
 1. bash build.bash
 1. cd -
-1. sh setup.sh
+1. sh setup.sh  # The shell written below
 
 ## Quick Script for Fedora21
 ```
