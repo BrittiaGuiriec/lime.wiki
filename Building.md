@@ -6,6 +6,7 @@
 * [Ubuntu (13.10)](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
 * [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
 * [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
+* [Fedora21](https://github.com/limetext/lime/wiki/Fedora21-build)
 
 ### Install required components
 
