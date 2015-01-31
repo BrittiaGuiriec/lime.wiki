@@ -12,43 +12,46 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 
 ## Quick Script for Fedora21
 
+`
+#!/bin/sh
 
-`#!/bin/sh`
+sudo yum install oniguruma-devel
 
-`sudo yum install oniguruma-devel`
+#sudo yum install qt5-qtquick1-devel
 
-`#sudo yum install qt5-qtquick1-devel`
+export GOROOT=$PWD/go
 
-`export GOROOT=$PWD/go`
+export PATH=$GOROOT/bin:$PATH
 
-`export PATH=$GOROOT/bin:$PATH`
-`export GOPATH=$PWD`
-`go get -u github.com/nsf/termbox-go`
-`go get -u github.com/limetext/rubex`
+export GOPATH=$PWD
 
-`go get -u github.com/limetext/lime/backend`
+go get -u github.com/nsf/termbox-go
 
-`go get -u github.com/limetext/lime/frontend/termbox`
+go get -u github.com/limetext/rubex
 
-`#go get -u github.com/limetext/lime/frontend/qml`
+go get -u github.com/limetext/lime/backend
 
-`cd $GOPATH/src/github.com/limetext/lime`
+go get -u github.com/limetext/lime/frontend/termbox
 
-`git submodule update --init`
+#go get -u github.com/limetext/lime/frontend/qml
 
-`cd $GOPATH/src/github.com/limetext/lime/frontend/termbox`
+cd $GOPATH/src/github.com/limetext/lime
 
-`go build main.go`
+git submodule update --init
 
-`#`
+cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
 
-`# Assime you can make a link to this from /usr/bin`
+go build main.go
 
-`#`
+#
 
-`./main`
+# Assime you can make a link to this from /usr/bin
 
-`#cd $GOPATH/src/github.com/limetext/lime/frontend/qml`
+#
 
-`#go build`
+./main
 
+#cd $GOPATH/src/github.com/limetext/lime/frontend/qml
+
+#go build
+`
