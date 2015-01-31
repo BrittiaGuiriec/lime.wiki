@@ -11,7 +11,6 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 1. sh setup.sh
 
 ## Quick Script for Fedora21
->
 #!/bin/sh
 sudo yum install oniguruma-devel
 #sudo yum install qt5-qtquick1-devel
@@ -33,4 +32,3 @@ go build main.go
 ./main
 #cd $GOPATH/src/github.com/limetext/lime/frontend/qml
 #go build
->
