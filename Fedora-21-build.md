@@ -22,11 +22,8 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 `export GOROOT=$PWD/go`
 
 `export PATH=$GOROOT/bin:$PATH`
-
 `export GOPATH=$PWD`
-
 `go get -u github.com/nsf/termbox-go`
-
 `go get -u github.com/limetext/rubex`
 
 `go get -u github.com/limetext/lime/backend`
