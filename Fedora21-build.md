@@ -28,7 +28,7 @@ git submodule update --init
 cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
 go build main.go
 #
-# Assime you can make a link to this from /usr/bin
+# Assume you can make a link to this from /usr/bin
 #
 ./main
 #cd $GOPATH/src/github.com/limetext/lime/frontend/qml
