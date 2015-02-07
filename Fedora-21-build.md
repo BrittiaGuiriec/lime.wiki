@@ -10,7 +10,7 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 1. cd -
 1. sh setup.sh  # The shell written below
 
-## Quick Script for Fedora21
+## Quick Script for Fedora 21
 ```
 #!/bin/sh
 sudo yum install oniguruma-devel
