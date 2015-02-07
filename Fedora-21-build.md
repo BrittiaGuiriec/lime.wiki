@@ -30,7 +30,7 @@ go install
 termbox
 #
 # While things run here.  There seems to be a problem due to relative path
-# searches in the source code.  i.e. running termbox from anywhere else
+# references in the source code.  i.e. running termbox from anywhere else
 # fails to find build dependencies.  Knowing what the full path should be from
 # natural go infrastructure would eliminate this problem.
 #
