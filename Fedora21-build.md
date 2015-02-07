@@ -14,24 +14,23 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 ```
 #!/bin/sh
 sudo yum install oniguruma-devel
-#sudo yum install qt5-qtquick1-devel
-export GOROOT=$PWD/go
+export GOROOT=<where you put go 1.4.1>
 export PATH=$GOROOT/bin:$PATH
-export GOPATH=$PWD
+export SRCPATH=$PWD
+export GOPATH=$SRCPATH
 go get -u github.com/nsf/termbox-go
 go get -u github.com/limetext/rubex
 go get -u github.com/limetext/lime/backend
 go get -u github.com/limetext/lime/frontend/termbox
-#go get -u github.com/limetext/lime/frontend/qml
-cd $GOPATH/src/github.com/limetext/lime
+cd $SRCPATH/src/github.com/limetext/lime
 git submodule update --init
-cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
+cd $SRCPATH/src/github.com/limetext/lime/frontend/termbox
 go build
 go install
 #
-# Assume you can make a link to this from /usr/bin
+# While things run here.  There seems to be a problem in that
+# go/src/systemcall is searched for in the GOPATH despite adding
+# GOROOT to the search path.
+# Which implies $GOROOT/src should be $SRCROOT/src for building 
 #
-./termbox
-#cd $GOPATH/src/github.com/limetext/lime/frontend/qml
-#go build
-```
+termbox
