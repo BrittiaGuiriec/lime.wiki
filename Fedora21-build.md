@@ -28,9 +28,8 @@ cd $SRCPATH/src/github.com/limetext/lime/frontend/termbox
 go build
 go install
 #
-# While things run here.  There seems to be a problem in that
-# go/src/systemcall is searched for in the GOPATH despite adding
-# GOROOT to the search path.
-# Which implies $GOROOT/src should be $SRCROOT/src for building 
-#
+# While things run here.  There seems to be a problem due to relative path
+# searches in the source code.  i.e. running tremble from anywhere else
+# fails to find build dependencies.  Knowing what the full path should be from
+# natural go infrastructure would eliminate this problem.
 termbox
