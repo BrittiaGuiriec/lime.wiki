@@ -27,9 +27,13 @@ git submodule update --init
 cd $SRCPATH/src/github.com/limetext/lime/frontend/termbox
 go build
 go install
+termbox
 #
 # While things run here.  There seems to be a problem due to relative path
 # searches in the source code.  i.e. running termbox from anywhere else
 # fails to find build dependencies.  Knowing what the full path should be from
 # natural go infrastructure would eliminate this problem.
-termbox
+#
+# install actually installed in $GOPATH/bin/termbox  but running it from there
+# fails dismally, due to relative path imports which go is highly sensitive and brittle about.
+#
