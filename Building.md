@@ -1,12 +1,12 @@
 ### Platform specific instructions
 * [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
 * [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
+* [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
 * [Mac OS X (10.9 / Mavericks)](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X-10.9--Mavericks)
 * [Ubuntu (14.04)](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
 * [Ubuntu (13.10)](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
 * [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
 * [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
-* [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
 
 ### Install required components
 
