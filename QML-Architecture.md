@@ -1,8 +1,8 @@
-The green lines in the following screenshot represent the top level Item in LimeView.qml
+The green lines in the following screenshot represent the top level `Item` object `id: viewItem` in LimeView.qml
 
 ![Green lines represent the bounding box for the top level limeview qml object.](https://cloud.githubusercontent.com/assets/7358/6317504/56d4eeba-ba1c-11e4-8976-e8ee02521784.png)
 
-The red lines in the following screenshot represent the Item > ListView (#view) object in LimeView.qml
+The red lines in the following screenshot represent the `Item` > `ListView` `id: view` object in LimeView.qml
 . Notice that each line of source code is rendered in one of the ListItem child views.
 
 ![Green lines represent the bounding box for the top level limeview qml object.](https://cloud.githubusercontent.com/assets/7358/6317509/bd7b0726-ba1c-11e4-91cd-0cefccca4050.png)
