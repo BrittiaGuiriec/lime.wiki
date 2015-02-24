@@ -4,4 +4,10 @@
 
 ## Backend Responsibilities
 
+### Color Schemes
+
+> "the color schemes it's mainly done in backend/textmate and backend/render and IMO frontend is responsible for showing the scheme and handling some interactions rendering and parsing is backend job"
+
+> -zoli
+
 ## Frontend Responsibilities
