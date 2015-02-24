@@ -1,1 +1,3 @@
-TBD
+## Backend Responsibilities
+
+## Frontend Responsibilities
