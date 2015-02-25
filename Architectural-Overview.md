@@ -1,6 +1,6 @@
 ## Frontends
 
-HTML Architecture and Development - [https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development)
+[HTML Architecture and Development Guide](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development)
 
 ## Backend Responsibilities
 
