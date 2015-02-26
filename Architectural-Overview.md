@@ -1,6 +1,7 @@
 ## Frontends
 
 [HTML Architecture and Development Guide](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development)
+[QML Architecture and Development Guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development)
 
 ## Backend Responsibilities
 
