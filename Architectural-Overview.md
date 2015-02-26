@@ -1,6 +1,6 @@
 ## Frontends
 
-[HTML Architecture and Development Guide](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development)
+[HTML Architecture and Development Guide](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development-Guide)
 
 [QML Architecture and Development Guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development)
 
