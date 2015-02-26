@@ -22,7 +22,7 @@ So the task at hand is to make all those red bits green by creating new tests or
 
 # QML Frontend
 
-If you've got some JS chops, you can help out with the QML frontend. Checkout the [QML Architecture and Development guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development) for more info.
+If you've got some JS chops, you can help out with the QML frontend. Checkout the [QML Architecture and Development guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development-Guide) for more info.
 
 # Implementing a new command
 
