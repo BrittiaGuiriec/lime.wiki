@@ -4,7 +4,7 @@ We are always thrilled to receive pull requests, and do our best to process them
 
 ## Setup Your Lime Environment
 
-Check out [[Forking]] page to learn about how to manage your fork within a Go project.
+Your first step should be getting a build running on your machine. See the [[Building]] wiki page for more information. Once you have  build running, check out [[Forking]] page to learn managing your fork within a Go project.
 
 ## Understanding the Codebase
 
