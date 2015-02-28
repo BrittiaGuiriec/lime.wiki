@@ -4,9 +4,9 @@ The best place to start for understanding the LimeText architecture is the [lime
 
 ## Frontends
 
-[HTML Architecture and Development Guide](https://github.com/limetext/lime/wiki/HTML-Architecture-and-Development-Guide)
+[[HTML Architecture & Development Guide|HTML Architecture and Development Guide]]
 
-[QML Architecture and Development Guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development-Guide)
+[[QML Architecture & Development Guide | QML Architecture & Development Guide]]
 
 ## Backend
 
