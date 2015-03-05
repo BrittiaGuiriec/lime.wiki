@@ -1,0 +1,1 @@
+See https://github.com/limetext/support/issues/1 for some discussion.
