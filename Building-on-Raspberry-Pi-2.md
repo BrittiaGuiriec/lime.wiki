@@ -18,9 +18,9 @@ GO is a Google Language written in C, although they pretend is written in GO (yo
 1. Raspbian OS operating system. Also known as Debian version "Wheezy" (or a derivative of DW..not sure).
 1. Python 2 and 3 (But you will need 3.4, that is why you see it installed below)
 
---- NOTE: apparently upgrading your "Wheezy" to "Jessie" gets you Python 3.4. I am trying this at the moment.
+--*NOTE: apparently upgrading your "Wheezy" to "Jessie" gets you Python 3.4. I am trying this at the moment.
 
---- NOTE2: apparently having several versions of Python adds complexity, so one route is to wipe out all installations and only have the one you need. However, that will likely create issues for other programs. The solution is to learn to use Virtual Environments! UGH! I'll keep you posted.
+--*NOTE2: apparently having several versions of Python adds complexity, so one route is to wipe out all installations and only have the one you need. However, that will likely create issues for other programs. The solution is to learn to use Virtual Environments! UGH! I'll keep you posted.
 
 1. A GUI (like windows or Mac or Ubuntu). If not already on the GUI start it up with `startx`.
 1. A text editor.
