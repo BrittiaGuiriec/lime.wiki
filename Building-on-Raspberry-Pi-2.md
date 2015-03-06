@@ -1,16 +1,17 @@
-##This Guide is an attempt to recompile Lime for the ARM on the Pi2 (ARM7).
-
 Many people installing on the RPi2 are new to Linux, and might have gotten here from a search so here is a little little background on the Pi and it's processor/chip: The Pi has an ARM processor, this is very different from what is on PCs, Macs and most Linux systems. So most software made for those other CPUs has to be recompiled from source to run on this ARM7 chip.
 
 Lime is written with the GO language and relies on the Python Language for some features.
 
-GO is a Google Language written in C, although they pretend is written in GO (you have to compile an earlier version of GO in C to be able to Compile the current version in GO! HA!) in any case, for Lime the old 1.4 version will suffice.
+GO is a Google Language written in C, although they pretend is written in GO (you have to compile an earlier version of GO in C to be able to compile the current version of GO in GO! HA!) in any case, for Lime the old 1.4 version will suffice.
 
-
+###This Guide is an attempt to recompile Lime for the ARM on the Pi2 (ARM7).
 
 >**Before you follow this guide**
+
 > I don't know what I am doing. I am new to Linux, Raspbian, Debian, startx, the Go language, the Python language, the C language, compiling stuff from source, GIT, Make, sudo, Nano, apt-get, VirtualEnv, Debian, Wheezy, Jessie and even GitHub!
+>
 >Still, I got pretty far..and Yes, you need to know all of that stuff and more to do this.
+>
 >Not afraid? ok.... Well here we go. If you are new to the Pi, this is as good as any exercise in something you might be doing often.
 
 ##What's on the Pi
