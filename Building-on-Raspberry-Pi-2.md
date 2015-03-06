@@ -40,6 +40,6 @@ That last command will take about an hour. RPi2 seems to loose its' Ethernet con
 
 This is where I am. Having some issues with some missing dependencies it appears.
 
-[Check out this thread:](https://github.com/limetext/support/issues/1#issuecomment-77384697)
+[Check out this thread on github.com/limetext/support/issues/](https://github.com/limetext/support/issues/1#issuecomment-77384697)
 
 ...to be continued
