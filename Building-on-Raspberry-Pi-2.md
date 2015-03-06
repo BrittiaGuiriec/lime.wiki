@@ -7,12 +7,15 @@
 1. A text editor.
 1. A WebKit based web browser (apparently outdated) I recommend installing Chromium
 1. A Terminal (UXTerm - 100 times better than Windows' command line)
+
 ##Prerequisites:
 - C compiler (preinstalled, but check)
 - GIT (preinstalled, but check)
 
-**Checking for C** Type ``gcc -v`` into terminal. If you get `gcc: command not found`` you need to install C: ``sudo apt-get install gcc libc6-dev``
+**Checking for C** Type ``gcc -v`` into terminal. If you get ``gcc: command not found`` you need to install C: ``sudo apt-get install gcc libc6-dev``
+
 **Checking for Git** type ``git`` into terminal. Again, if you get a not found error, install it: ``apt-get install git``.
+
 ##Basic Steps:
 
 - Compile and install the Go language. 
