@@ -1,10 +1,20 @@
-Many people installing on the RPi2 are new to Linux, and might have gotten here from a search so a little background: The Pi has an ARM processor. So most software made for other CPUs has to be recompiled from source.
-This Guide is an attempt to recompile Lime for the ARM on the Pi (ARM7)
+Many people installing on the RPi2 are new to Linux, and might have gotten here from a search so here is a little little background on the Pi and it's processor/chip: The Pi has an ARM processor, this is very different from what is on PCs, Macs and most Linux systems. So most software made for those other CPUs has to be recompiled from source to run on this ARM7 chip.
+
+This Guide is an attempt to recompile Lime for the ARM on the Pi2 (ARM7).
+
+>**Before you follow this guide**
+> I don't know what I am doing. I am new to Linux, Raspbian, Debian, startx, the Go language, the Python language, the C language, compiling stuff from source, GIT, Make, sudo, Nano, apt-get, Debian, Wheezy, Jessie and even GitHub!
+>Still, I got pretty far..and Yes, you need to know all of that stuff and more to do this.
+>Not afraid? ok.... Well here we go. If you are new to the Pi, this is as good as any exercise in something you might be doing often.
 
 ##What's on the Pi
+1. Raspbian OS operating system. Also known as Debian version "Wheezy" (or a derivative of DW..not sure).
 1. Python 2 and 3 (But you will need 3.4, that is why you see it installed below)
-1. A GUI. If not already on the GUI log in with `startx`.
+-- NOTE: apparently upgrading your "Wheezy" to "Jessie" gets you Python 3.4. I am trying this at the moment.
+-- NOTE2: apparently having several versions of Python adds complexity, so one route is to wipe out all installations and only have the one you need. However, that will likely create issues for other programs. The solution is to learn to use VirtualEnvironments! UGH! I'll keep you posted
+1. A GUI (like windows or Mac or Ubuntu). If not already on the GUI start it up with `startx`.
 1. A text editor.
+-- NOTE: You will have to make changes to configurations files where you need the Windows equivalent of Admin rights (sudo). I have not found a way to do this from the GUI editor. So in those cases you need to open a terminal and type ``sudo nano path\to\you\file\filename``. So you have to learn Nano. UHG! 
 1. A WebKit based web browser (apparently outdated) I recommend installing Chromium
 1. A Terminal (UXTerm - 100 times better than Windows' command line)
 
