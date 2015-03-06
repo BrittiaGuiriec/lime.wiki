@@ -1,16 +1,16 @@
-
-``See https://github.com/limetext/support/issues/1 for some discussion.``
+Many people installing on the RPi2 are new to Linux, and might have gotten here from a search so a little background: The Pi has an ARM processor. So most software made for other CPUs has to be recompiled from source.
+This Guide is an attempt to recompile Lime for the ARM on the Pi (ARM7)
 
 ##What's on the Pi
-1. Python 2 and 3 (You will need 3.4)
-1. A GUI. 
+1. Python 2 and 3 (But you will need 3.4, that is why you see it installed below)
+1. A GUI. If not already on the GUI log in with `startx`.
 1. A text editor.
 1. A WebKit based web browser (apparently outdated) I recommend installing Chromium
 1. A Terminal (UXTerm - 100 times better than Windows' command line)
 
 ##Prerequisites:
-- C compiler (preinstalled, but check)
-- GIT (preinstalled, but check)
+- C compiler (pre-installed, but check)
+- GIT (pre-installed, but check)
 
 **Checking for C** Type ``gcc -v`` into terminal. If you get ``gcc: command not found`` you need to install C: ``sudo apt-get install gcc libc6-dev``
 
@@ -31,8 +31,11 @@ git checkout go1.4.1
 cd src
 sudo ./all.bash
 ```
-https://golang.org/doc/install/source
+That last command will take about an hour. RPi2 seems to loose its' Ethernet connection when it sleeps, so stick around.
+
+[GO Source install reference](https://golang.org/doc/install/source)
 
 
 ## Installing Python 3.4
 
+...to be continued
