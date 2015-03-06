@@ -16,10 +16,22 @@
 
 **Checking for Git** type ``git`` into terminal. Again, if you get a not found error, install it: ``apt-get install git``.
 
-##Basic Steps:
+##Steps Overview:
 
 - Compile and install the Go language. 
 - Compile and install Python.
-- Compile and Install Lime
+- Compile and Install Lime.
+
+##Installing GO
+```
+git clone https://go.googlesource.com/go
+cd go
+git checkout go1.4.1
+cd go/src
+sudo ./all.bash
+
+```
+https://golang.org/doc/install/source
+
 
 
