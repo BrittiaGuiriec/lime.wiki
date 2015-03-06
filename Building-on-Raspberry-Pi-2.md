@@ -24,6 +24,7 @@
 
 ##Installing GO
 ```
+cd ~/
 git clone https://go.googlesource.com/go
 cd go
 git checkout go1.4.1
