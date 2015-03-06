@@ -30,7 +30,6 @@ cd go
 git checkout go1.4.1
 cd go/src
 sudo ./all.bash
-
 ```
 https://golang.org/doc/install/source
 
