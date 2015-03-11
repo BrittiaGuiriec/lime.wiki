@@ -6,7 +6,7 @@ Homebrew (often referred as just brew to resemble its command) is a package mana
 ## Installing dependencies
 We can install all packages with one command (*after brew has been installed and working of course*). 
 ```
-$ brew install pkg-config go mercurial oniguruma python3
+$ brew install pkg-config go mercurial oniguruma python3 qt5
 ```
 This always goes wrong  when python3.rb is executed(installing Python3). Maybe downloading dmg a better choice. 
 for osx 10.6 or later
