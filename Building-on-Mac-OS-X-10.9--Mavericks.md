@@ -17,9 +17,9 @@ for osx 10.5
 ```
 $ curl -O https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.5.dmg
 ```
-Before building you will need to add the python3 path to your PKG_CONFIG_PATH.
+Before building you will need to add the python3 and qt5 paths to your PKG_CONFIG_PATH.
 ```
-$ export PKG_CONFIG_PATH=$(brew --prefix python3)/Frameworks/Python.framework/Versions/3.4/lib/pkgconfig
+$ export PKG_CONFIG_PATH=$(brew --prefix python3)/Frameworks/Python.framework/Versions/3.4/lib/pkgconfig:$(brew --prefix qt5)/lib/pkgconfig
 ````
 
 All external dependencies are now installed.  Continue to the instructions on the [[Building]] page.
