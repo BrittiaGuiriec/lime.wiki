@@ -7,7 +7,7 @@ Homebrew (often referred as just `brew` to resemble its command) is a package ma
 
 ## Installing dependencies
 
-Once Homebre is installed, install the dependencies:
+Once Homebrew is installed, install the following dependencies:
 
 ```
 $ brew install pkg-config go mercurial oniguruma python3 qt5
