@@ -1,4 +1,7 @@
-### Platform specific instructions
+We'll go through how to set up Lime for development here. If you have trouble, try one of the platform specific instruction sets below, or the [Troubleshooting](https://github.com/limetext/lime/wiki/Troubleshooting) page.
+
+
+### Platform Specific Instructions
 * [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
 * [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
 * [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
@@ -9,96 +12,137 @@
 * [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
 * [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
-### Install required components
 
-- Python 3.4
-- Oniguruma
-- Git
-- Mercurial
-- Go 1.4 installed and some familiarity with [writing code in Go](http://golang.org/doc/code.html).
+## Backend
 
-### Download the needed repositories
+Most of Lime's logic is in the [backend](https://github.com/limetext/lime-backend) package, so that's where you'll probably want to start.
 
+
+### Install Dependencies
+
+Using your package manager of choice, make sure you have the following installed before you start:
+* Git
+* Mercurial
+* Go 1.4
+* Python 3.4
+* Oniguruma
+
+You should also make yourself familiar with [writing code in Go](http://golang.org/doc/code.html).
+
+
+### Get the Backend
+
+Go get the backend.
 ```
-go get github.com/limetext/lime/frontend/... 
-```
-
-If you have various other go code on your machine, it's possible that your local code of those libraries are stale and need to be updated. In that instance you can run the following command that will update all dependencies:
-```
-go get -u github.com/limetext/lime/frontend/...
-```
-
-
-
-We also need to init and update all submodules which isn't done automatically by go get.
-```
-cd $GOPATH/src/github.com/limetext/lime
-git submodule update --init
+go get github.com/limetext/lime-backend/lib/...
 ```
 
-### Make sure it works as expected
-
+If you have various other go packages on your machine, it's possible that your local copies of those libraries are stale and need to be updated. If that's the case, add the `-u` flag to update all the dependencies.
 ```
-go test github.com/limetext/lime/backend/... github.com/limetext/lime/frontend/...
-```
-
-### Common build errors and solutions
-#### /xxx/github.com/limetext/text/settings.go:69: method s.onChange is not an expression, must be called
-You are building using Go 1.0, please update to the newest Go release.
-
-#### clang: error: argument unused during compilation: '-fno-eliminate-unused-debug-types'
-You are using a version of Go < 1.2. Please update to the newest Go release. If you have a proper gcc installed (not just an alias for clang), you can also try setting the environment variable ```CC``` to ```gcc```.
-
-#### Package oniguruma was not found in the pkg-config search path.
-On Ubuntu Saucy, add the [oniguruma.pc](https://github.com/limetext/rubex/blob/master/oniguruma.pc) file to your /usr/lib/pkgconfig directory. Or alternatively, export ```PKG_CONFIG_PATH``` before running ```go get```:
-
-```
-export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex
+go get -u github.com/limetext/lime-backend/lib/...
 ```
 
-#### Package python3.4 was not found in the pkg-config search path.
-On Ubuntu: 
+You also need to init and update all the submodules which isn't done automatically by `go get`.
 ```
-sudo add-apt-repository ppa:fkrull/deadsnakes
-sudo apt-get update
-sudo apt-get install python3.4 python3.4-dev
+cd $GOPATH/src/github.com/limetext/lime-backend
+git submodule update --init --recursive
 ```
 
-#### inconsistent definitions for C.PyLong_AsLong or similar
 
-Try updating to Go 1.3.3
+### Test It
 
-# To use termbox frontend
-
+Now make sure it all installed correctly by running the tests.
 ```
-cd $GOPATH/src/github.com/limetext/lime/frontend/termbox
+go test github.com/limetext/lime-backend/lib/...
+```
+
+
+## Frontends
+
+There are currently three frontends to work on. Our main focus right now is the [QML](https://github.com/limetext/lime-qml) frontend, but there is also an [HTML](https://github.com/limetext/lime-html) frontend as well as a [termbox](https://github.com/limetext/lime-termbox) frontend in development.
+
+
+### QML
+
+To run the QML frontend, you'll also need Qt 5 installed.
+
+
+#### Get the QML Frontend
+
+Go get the QML frontend.
+```
+go get github.com/limetext/lime-qml/main/...
+```
+
+You also need to init and update all the submodules again.
+```
+cd $GOPATH/src/github.com/limetext/lime-qml
+git submodule update --init --recursive
+```
+
+#### Building the QML Frontend
+
+To build and run:
+```
+cd $GOPATH/src/github.com/limetext/lime-qml/main
 go build
-./termbox main.go
-````
-
-Press Ctrl+Q to exit.
-
-# To use qml frontend
-
-Presuming [qml](https://github.com/niemeyer/qml/#installation) is already installed:
-
-On Ubuntu Saucy, you have to download [QT 5.2](http://download.qt-project.org/development_releases/qt/5.2/5.2.0-beta1/), and ``` export LIBRARY_PATH=/your/installation/location```.
-
+./main
 ```
-cd $GOPATH/src/github.com/limetext/lime/frontend/qml
+
+Press <kbd>Ctrl</kbd> / <kbd>Cmd</kbd> + <kbd>Q</kbd> to quit.
+
+
+### Termbox
+
+
+#### Get the Termbox Frontend
+
+Go get the termbox frontend.
+```
+go get github.com/limetext/lime-termbox/main/...
+```
+
+You also need to init and update all the submodules again.
+```
+cd $GOPATH/src/github.com/limetext/lime-termbox
+git submodule update --init --recursive
+```
+
+#### Building the Termbox Frontend
+
+To build and run:
+```
+cd $GOPATH/src/github.com/limetext/lime-termbox/main
 go build
-./qml
+./main main.go
 ```
 
-# To use HTML frontend
+Press <kbd>Ctrl</kbd> / <kbd>Cmd</kbd> + <kbd>Q</kbd> to quit.
 
+
+### HTML
+
+
+#### Get the HTML Frontend
+
+Go get the HTML frontend.
 ```
-cd $GOPATH/src/github.com/limetext/lime/frontend/html
-go run main.go
+go get github.com/limetext/lime-html/main/...
 ```
 
-If you run into `cannot find package "code.google.com/p/go.net/websocket" in any of:`, you are missing the websocket module and have to install it.
+You also need to init and update all the submodules again.
+```
+cd $GOPATH/src/github.com/limetext/lime-html
+git submodule update --init --recursive
+```
 
+#### Building the HTML Frontend
+
+To build and run:
 ```
-go get code.google.com/p/go.net/websocket
+cd $GOPATH/src/github.com/limetext/lime-html/main
+go build
+./main
 ```
+
+This starts a webserver listening on `localhost:8080`. Point your browser there.
