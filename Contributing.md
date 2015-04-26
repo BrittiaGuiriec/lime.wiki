@@ -4,7 +4,7 @@ We are always thrilled to receive pull requests, and do our best to process them
 
 ## Setup Your Lime Environment
 
-Your first step should be getting a build running on your machine. See the [[Building]] wiki page for more information. Once you have  build running, check out [[Forking]] page to learn managing your fork within a Go project.
+Your first step should be getting a build running on your machine. See the [[Building]] wiki page for more information. Once you have a build running, check out [[Forking]] page to learn managing your fork within a Go project.
 
 ## Understanding the Codebase
 
@@ -22,7 +22,7 @@ We have created an [easy fix](https://github.com/limetext/lime/labels/easy%20fix
 
 ## QML Frontend
 
-If you've got some QT/QML experience or ever some JS chops, you can help out with the QML frontend. Checkout the [QML Architecture and Development guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development-Guide) for more info.
+If you've got some QT/QML experience or even some JS chops, you can help out with the QML frontend. Checkout the [QML Architecture and Development guide](https://github.com/limetext/lime/wiki/QML-Architecture-&-Development-Guide) for more info.
 
 ## Implementing a new command
 
