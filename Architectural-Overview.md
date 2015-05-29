@@ -2,7 +2,7 @@
 
 
 
-The best place to start for understanding the LimeText architecture is the [limetext godocs](http://godoc.org/github.com/limetext/lime). As these docs are generated from source, it will continue to be the most up to date resource.
+The best place to start for understanding the LimeText architecture are the [limetext godocs](https://godoc.org/github.com/limetext/lime-backend). As these docs are generated from source, it will continue to be the most up to date resource.
 
 [![GoDoc](https://godoc.org/github.com/limetext/lime?status.svg)](https://godoc.org/github.com/limetext/lime)
 
