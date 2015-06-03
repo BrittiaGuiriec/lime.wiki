@@ -4,6 +4,11 @@
 |------------|--------------------------------|----------------------|-----|-----------|--------|
 | Command    | `python3.4 python3.4-dev` | `libonig2 libonig-dev` | `git` |`mercurial`      | `golang` |
 
+To meet all the dependencies : 
+```
+sudo apt-get install python3.4 libonig2 libonig-dev git golang python3-dev libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin hg
+```
+
 ### Downloading backend and setting up environment
 
 Backend will be automatically downloaded as frontend's dependency. 
