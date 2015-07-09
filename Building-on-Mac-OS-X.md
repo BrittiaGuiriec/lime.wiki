@@ -16,7 +16,7 @@ $ brew install pkg-config go mercurial oniguruma python3 qt5
 Before building you will need to add the `python3` and `qt5` paths to your `PKG_CONFIG_PATH`:
 
 ```
-$ export PKG_CONFIG_PATH=$(brew --prefix python3)/Frameworks/Python.framework/Versions/3.4/lib/pkgconfig:$(brew --prefix qt5)/lib/pkgconfig
+$ export PKG_CONFIG_PATH=$(brew --prefix python3)/Frameworks/Python.framework/Versions/3.4/lib/pkgconfig:$(brew --prefix qt5)/lib/pkgconfig:$(brew --prefix oniguruma)/lib/pkgconfig
 ````
 
 All external dependencies are now installed.  Continue on to the instructions on the [[Building]] page.
