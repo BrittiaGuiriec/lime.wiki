@@ -35,3 +35,14 @@ For osx 10.5:
 ```
 $ curl -O https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.5.dmg
 ```
+
+## Missing GoPath
+If you get the error:
+```
+$ package github.com/limetext/lime-backend/lib/...: cannot download, $GOPATH not set. For more details see: go help gopath
+```
+
+Set a GoPath
+```
+$ mkdir ~/.gopath; export GOPATH=~/.gopath
+```
