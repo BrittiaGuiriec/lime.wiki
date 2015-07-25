@@ -13,7 +13,7 @@ sudo apt-get update
 ```
 and after that do:
 ```
-sudo apt-get install python3.4 libonig2 libonig-dev git golang python3-dev libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin mercurial
+sudo apt-get install python3.4 libonig2 libonig-dev git golang python3-dev mercurial libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
 ```
 
 ### Downloading backend and setting up environment
@@ -54,7 +54,11 @@ Lime text frontends comes in three variants :
 #QML
 
 ###Getting the QML
-To run the QML frontend, you'll also need Qt 5 installed.
+To run the QML frontend, you'll need Qt 5 installed:
+```
+sudo apt-get install libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
+```
+
 Go get the QML frontend.
 ```
 go get github.com/limetext/lime-qml/main/...
