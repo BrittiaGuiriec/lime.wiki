@@ -6,6 +6,7 @@ We'll go through how to set up Lime for development here. If you have trouble, t
 * [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
 * [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
 * [Mac OS X](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X)
+* [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
 * [Raspberry Pi 2](https://github.com/limetext/lime/wiki/Building-on-Raspberry-Pi-2)
 * [Ubuntu (14.04)](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
 * [Ubuntu (13.10)](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
