@@ -14,7 +14,7 @@ source ~/.bashrc
 sudo apt-get install libonig-dev python3.4-dev
 go get github.com/limetext/lime/backend
 go get github.com/limetext/lime/frontend/termbox
-cd $LIMETEXT/src/github.com/limetext/lime
+cd $LIMETEXT_DIRECTORY/src/github.com/limetext/lime
 git submodule update --init
 ```
 For qml frontend:
