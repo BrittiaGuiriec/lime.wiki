@@ -10,6 +10,7 @@ tar xf go1.2.2.linux-amd64.tar.gz
 echo "export GOROOT=$LIMETEXT_DIRECTORY/go" >> ~/.bashrc
 echo "export GOPATH=$LIMETEXT_DIRECTORY" >> ~/.bashrc
 echo "export PATH=\$GOPATH/bin:\$GOROOT/bin:\$PATH" >> ~/.bashrc
+source ~/.bashrc
 sudo apt-get install libonig-dev python3.4-dev
 go get github.com/limetext/lime/backend
 go get github.com/limetext/lime/frontend/termbox
