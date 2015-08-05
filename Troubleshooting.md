@@ -22,3 +22,8 @@ sudo add-apt-repository ppa:fkrull/deadsnakes
 sudo apt-get update
 sudo apt-get install python3.4 python3.4-dev
 ```
+
+##### It builds fine, but crashes when I try to start it with a log message like `[09:31:42 UTC 2015/08/04] [EROR] (log.(*logger).Error:5) Unable to load colorscheme definition: open ../packages/themes/TextMate-Themes/Monokai.tmTheme: no such file or directory`
+
+You need to [init and update the git submodules](https://github.com/limetext/lime/wiki/Building#get-the-backend).
+
