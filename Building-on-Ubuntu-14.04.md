@@ -6,7 +6,7 @@
 
 To meet all the dependencies : 
 
-for the latest version of go (because the one in the repo's is old do:
+for the latest version of go (because the one in the repo's is old) do:
 ```
 sudo add-apt-repository ppa:evarlast/golang1.4
 sudo apt-get update
