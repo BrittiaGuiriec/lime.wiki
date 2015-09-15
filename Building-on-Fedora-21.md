@@ -13,6 +13,7 @@ Use go from the latest source: [https://golang.org/doc/install](https://golang.o
 ## Quick Script for Fedora 21
 ```
 #!/bin/sh
+# ozialien@gmail.com
 sudo yum install oniguruma-devel
 export GOROOT=<where you put go 1.4.1>
 export PATH=$GOROOT/bin:$PATH
