@@ -1,8 +1,8 @@
 # Base dependencies
 
-| Dependency | Python 3.4                     | Oniguruma            | Git | Mercurial | Go 1.4 |
+| Dependency | Python 3.5                     | Oniguruma            | Git | Mercurial | Go 1.4 |
 |------------|--------------------------------|----------------------|-----|-----------|--------|
-| Command    | `python3.4 python3.4-dev` | `libonig2 libonig-dev` | `git` |`mercurial`      | `golang` |
+| Command    | `python3.5 python3.5-dev` | `libonig2 libonig-dev` | `git` |`mercurial`      | `golang` |
 
 To meet all the dependencies : 
 
@@ -11,9 +11,10 @@ for the latest version of go (because the one in the repo's is old) do:
 sudo add-apt-repository ppa:evarlast/golang1.4
 sudo apt-get update
 ```
+
 and after that do:
 ```
-sudo apt-get install python3.4 libonig2 libonig-dev git golang python3-dev mercurial libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
+sudo apt-get install python3.5 python3.5-dev libonig2 libonig-dev git golang mercurial libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
 ```
 
 ### Downloading backend and setting up environment
