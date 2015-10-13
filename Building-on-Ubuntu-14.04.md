@@ -9,11 +9,16 @@ To meet all the dependencies :
 for the latest version of go (because the one in the repo's is old) do:
 ```
 sudo add-apt-repository ppa:evarlast/golang1.4
-sudo apt-get update
+```
+
+As of October 13th 2015, python 3.5 isn't on the official ubuntu repo, you can find it in this one:
+```
+sudo add-apt-repository ppa:fkrull/deadsnakes
 ```
 
 and after that do:
 ```
+sudo apt-get update
 sudo apt-get install python3.5 python3.5-dev libonig2 libonig-dev git golang mercurial libqt5qml-graphicaleffects libqt5opengl5-dev qtbase5-private-dev qtdeclarative5-dev qtdeclarative5-controls-plugin qtdeclarative5-quicklayouts-plugin qtdeclarative5-qtquick2-plugin qtdeclarative5-dialogs-plugin qtdeclarative5-window-plugin
 ```
 
