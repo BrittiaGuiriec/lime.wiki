@@ -24,3 +24,4 @@
 
 - `qt5-graphicaleffects`
 - `qt5-quickcontrols`
+- `icu`
