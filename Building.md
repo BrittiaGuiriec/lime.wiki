@@ -25,7 +25,7 @@ Using your package manager of choice, make sure you have the following installed
 * Git
 * Mercurial
 * Go 1.4
-* Python 3.4
+* Python 3.5
 * Oniguruma
 
 You should also make yourself familiar with [writing code in Go](http://golang.org/doc/code.html).
