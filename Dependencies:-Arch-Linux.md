@@ -1,32 +1,17 @@
-# Backend
-
-### Dependencies
-
-#### From Extra
+## Backend
 
 - `git`
 - `go`
-
-#### From Community
-
 - `oniguruma`
 
 
-# Frontends
+## Frontends
 
-## All
-
-### Additional Dependencies
-
-#### From Extra
+All the Frontends require the Backend dependencies along with the following:
 
 - `python`
 
-## QML
-
-### Additional Dependencies
-
-#### From Extra
+### QML
 
 - `qt5-graphicaleffects`
 - `qt5-quickcontrols`
