@@ -6,7 +6,7 @@ QML supports [JavaScript expressions](http://doc.qt.io/qt-5/qtqml-javascript-exp
 
 ### Getting Started
 
-First, `cd` into the `frontend/qml` directory. From there run `go build && ./qml`. This will compile and launch the QML frontend.
+Make sure you can [build](https://github.com/limetext/lime/wiki/Building) and run the QML frontend.
 
 ### Debugging
 
