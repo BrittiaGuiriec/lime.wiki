@@ -16,47 +16,39 @@ The instructions here should be sufficient (and are the ones periodically update
 - [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
 
-## Backend
-
-Most of Lime's logic is in the [backend](https://github.com/limetext/lime-backend) package, so that's where you'll probably want to start.
-
-
 ### Install Dependencies
 
-Using your package manager of choice, make sure you have the following installed before you start:
-* Git
-* Mercurial
-* Go 1.4
-* Python 3.5
-* Oniguruma
+You will need the following installed before you start:
+
+- Git
+- Go 1.5
+- Python 3.5
+- Oniguruma
 
 You should also make yourself familiar with [writing code in Go](http://golang.org/doc/code.html).
 
+We use [Glide](https://github.com/Masterminds/glide) to pin Go dependencies, but it can be considered optional (and these instruction won't use it).
 
-### Get the Backend
 
-Go get the backend.
-```
-go get github.com/limetext/lime-backend/lib/...
-```
+## Backend
 
-If you have various other go packages on your machine, it's possible that your local copies of those libraries are stale and need to be updated. If that's the case, add the `-u` flag to update all the dependencies.
-```
-go get -u github.com/limetext/lime-backend/lib/...
-```
+Lime Text is component based, but the core package that all frontends rely on is the [backend](https://github.com/limetext/backend).
 
-You also need to init and update all the submodules which isn't done automatically by `go get`.
+
+### Install
+
+Go get the backend, making sure all dependencies are up to date.
 ```
-cd $GOPATH/src/github.com/limetext/lime-backend
-git submodule update --init --recursive
+go get -u github.com/limetext/backend/...
 ```
 
 
-### Test It
+### Test
 
-Now make sure it all installed correctly by running the tests.
+Now make sure it installed correctly by running the tests.
 ```
-go test github.com/limetext/lime-backend/lib/...
+cd $GOPATH/src/github.com/limetext/backend
+make test
 ```
 
 
