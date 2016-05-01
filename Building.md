@@ -16,7 +16,7 @@ The instructions here should be sufficient (and are the ones periodically update
 - [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
 
-### Install Dependencies
+### Dependencies
 
 You will need the following installed before you start:
 
