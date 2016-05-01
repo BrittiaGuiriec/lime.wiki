@@ -12,6 +12,7 @@ The instructions here should be complete (if missing some platform specific deta
 - [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
 - [Raspberry Pi 2](https://github.com/limetext/lime/wiki/Building-on-Raspberry-Pi-2)
 - [Ubuntu 14.04](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
+- [Ubuntu 16.04](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-16.04)
 - [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
 - [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
