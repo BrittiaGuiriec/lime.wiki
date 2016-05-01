@@ -1,9 +1,9 @@
-We'll go through how to set up Lime for development here. If you have trouble, try one of the platform specific instruction sets below, or the [[Troubleshooting]] page.
+We'll go through how to set up Lime for development here. If you have trouble, try the [[Troubleshooting]] page, or one of the platform specific instruction sets below.
 
 
 ### Supplemental Platform Specific Instructions
 
-The instructions here should be sufficient (and are the ones periodically updated by the maintainers), but specific instructions exist for certain platforms.
+The instructions here should be complete (if missing some platform specific details), and are periodically updated by the maintainers. Specific instructions exist for certain platforms, but they are frequently out of date, so use with caution.
 
 - [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
 - [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
@@ -27,7 +27,7 @@ You will need the following installed before you start:
 
 You should also make yourself familiar with [writing code in Go](http://golang.org/doc/code.html).
 
-We use [Glide](https://github.com/Masterminds/glide) to pin Go dependencies, but it can be considered optional (and these instruction won't use it).
+We also use [Glide](https://github.com/Masterminds/glide) to pin Go dependencies, but it can be considered optional (and these instructions won't use it).
 
 
 ## Backend
