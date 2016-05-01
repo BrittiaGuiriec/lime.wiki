@@ -1,17 +1,19 @@
-We'll go through how to set up Lime for development here. If you have trouble, try one of the platform specific instruction sets below, or the [Troubleshooting](https://github.com/limetext/lime/wiki/Troubleshooting) page.
+We'll go through how to set up Lime for development here. If you have trouble, try one of the platform specific instruction sets below, or the [[Troubleshooting]] page.
 
 
-### Platform Specific Instructions
-* [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
-* [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
-* [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
-* [Mac OS X](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X)
-* [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
-* [Raspberry Pi 2](https://github.com/limetext/lime/wiki/Building-on-Raspberry-Pi-2)
-* [Ubuntu (14.04)](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
-* [Ubuntu (13.10)](https://github.com/limetext/lime/wiki/Ubuntu-13.10-(and-probably-others)-quickstart)
-* [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
-* [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
+### Supplemental Platform Specific Instructions
+
+The instructions here should be sufficient (and are the ones periodically updated by the maintainers), but specific instructions exist for certain platforms.
+
+- [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
+- [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
+- [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
+- [Mac OS X](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X)
+- [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
+- [Raspberry Pi 2](https://github.com/limetext/lime/wiki/Building-on-Raspberry-Pi-2)
+- [Ubuntu 14.04](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
+- [Vagrant](https://github.com/limetext/lime/wiki/Building-on-Vagrant)
+- [Windows](https://github.com/limetext/lime/wiki/Building-on-Windows)
 
 
 ## Backend
