@@ -6,8 +6,6 @@
 
 - `git`
 - `go`
-- `mercurial`
-- `python`
 
 #### From Community
 
@@ -15,6 +13,14 @@
 
 
 # Frontends
+
+## All
+
+### Additional Dependencies
+
+#### From Extra
+
+- `python`
 
 ## QML
 
