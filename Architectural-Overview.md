@@ -16,7 +16,7 @@ The best place to start for understanding the LimeText architecture are the [lim
 
 ### Getting Started
 
-Your first resource for understanding the lime backend should be the [godoc for the backend package](http://godoc.org/github.com/limetext/lime-backend/lib).
+Your first resource for understanding the lime backend should be the [godoc for the backend package](https://godoc.org/github.com/limetext/backend).
 
 > "backend talks to frontend mostly through [Frontend interface](https://godoc.org/github.com/limetext/lime-backend/lib#Frontend) (IMO it's not completed yet) and somehow the registered events but currently the frontend is free to import and use exported api of backend packages There are some discussions on [#281](https://github.com/limetext/lime/pull/281#issuecomment-4320265) about the api and other stuff."
 
