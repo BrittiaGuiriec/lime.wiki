@@ -1,8 +1,8 @@
 Overview: Building this library is a little tricky on CentOS due to the OS's aversion to bleeding edge technologies. This tutorial assumes that you are using CentOS7 and that you have already installed the default EPL repos. Word of caution. I have not tested this psuedo-installation script, rather I got this repository working after about an hour and thought I'd share a few things to help speed things up. 
 #Backend
 `sudo yum install golang`
-'export PKG_CONFIG_PATH=/usr/share/pkgconfig/'
-'export GO_PATH=somewhere_on_your_system' 
+`export PKG_CONFIG_PATH=/usr/share/pkgconfig/`
+`export GO_PATH=somewhere_on_your_system`
 
 I used .go as the go path.
 
