@@ -6,6 +6,7 @@ We'll go through how to set up Lime for development here. If you have trouble, t
 The instructions here should be complete (if missing some platform specific details), and are periodically updated by the maintainers. Specific instructions exist for certain platforms, but they are frequently out of date, so use with caution.
 
 - [Arch Linux](https://github.com/limetext/lime/wiki/Building-on-Arch-Linux)
+- [Centos 7](https://github.com/limetext/lime/wiki/Building-on-CentOS-7)
 - [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
 - [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
 - [Mac OS X](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X)
