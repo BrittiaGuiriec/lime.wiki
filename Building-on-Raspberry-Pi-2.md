@@ -65,17 +65,17 @@ This is where I am. Having some issues with some missing dependencies it appears
 
 ...to be continued
 
-# Lines below added by abhijithcr...
-#Now create a directory 'gocode' inside the 'go' directory.
-#Next, set paths in ~/.bashrc
+ Lines below added by abhijithcr...
+Now create a directory 'gocode' inside the 'go' directory.
+Next, set paths in ~/.bashrc
 
 $ sudo nano ~/.bashrc
-#Scroll to the end of the file and type in the following two lines.
+Scroll to the end of the file and type in the following two lines.
 export GOPATH=$HOME/go/gocode
 export PATH=$PATH:$GOROOT/bin:$HOME/go/bin
-#now press Control+o (writeout - for save) and then Control+x for exit
+now press Control+o (writeout - for save) and then Control+x for exit
 
-#The next module which needs to be installed is 'oniguruma'. Use the following command lines for that.
-
+## installing oniguruma
+The next module which needs to be installed is 'oniguruma'. Use the following command lines for that.
 $ sudo apt-get install libonig-dev
 $ gem install oniguruma
