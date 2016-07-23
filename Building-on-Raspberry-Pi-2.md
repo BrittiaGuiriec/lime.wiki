@@ -57,7 +57,6 @@ That last command will take about an hour. RPi2 seems to loose its' Ethernet con
 
 [GO Source install reference](https://golang.org/doc/install/source)
 
-
 ## Installing Python 3.4
 
 This is where I am. Having some issues with some missing dependencies it appears.
@@ -65,3 +64,18 @@ This is where I am. Having some issues with some missing dependencies it appears
 [Check out this thread on github.com/limetext/support/issues/](https://github.com/limetext/support/issues/1#issuecomment-77384697)
 
 ...to be continued
+
+# Lines below added by abhijithcr...
+#Now create a directory 'gocode' inside the 'go' directory.
+#Next, set paths in ~/.bashrc
+
+$ sudo nano ~/.bashrc
+#Scroll to the end of the file and type in the following two lines.
+export GOPATH=$HOME/go/gocode
+export PATH=$PATH:$GOROOT/bin:$HOME/go/bin
+#now press Control+o (writeout - for save) and then Control+x for exit
+
+#The next module which needs to be installed is 'oniguruma'. Use the following command lines for that.
+
+$ sudo apt-get install libonig-dev
+$ gem install oniguruma
