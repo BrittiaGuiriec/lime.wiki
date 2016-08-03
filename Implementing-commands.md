@@ -36,5 +36,5 @@ See the [*_test.go](https://github.com/limetext/lime/tree/master/backend/command
 # Other references
 
 * [Lime Command interface Api Documentation](http://godoc.org/github.com/limetext/backend/lib#Command)
-* Go code for a couple of commands [lime/backend/commands](https://github.com/limetext/commands/tree/master)
+* Go code for a couple of commands [limetext/commands](https://github.com/limetext/commands/tree/master)
 * Sublime Text 3 unofficial (and [open source](https://github.com/guillermooo/sublime-undocs/)!) [Command documentation](http://docs.sublimetext.info/en/sublime-text-3/extensibility/commands.html)
