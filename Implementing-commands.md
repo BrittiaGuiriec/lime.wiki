@@ -6,9 +6,9 @@ The most important method to implement here are the different Run methods (depen
 
 # Command arguments
 
-Any arguments that the command will take should be struct members of the command type, as for example shown by the [MoveCommand type definition](http://godoc.org/github.com/limetext/backend/commands#MoveCommand). The members of the type should be named in [UpperCamelCase](http://en.wikipedia.org/wiki/UpperCamelCase) in the struct, but in its serialized text form should be in [snake_case](http://en.wikipedia.org/wiki/Snake_case).
+Any arguments that the command will take should be struct members of the command type, as for example shown by the [MoveCommand type definition](http://godoc.org/github.com/limetext/commands#MoveCommand). The members of the type should be named in [UpperCamelCase](http://en.wikipedia.org/wiki/UpperCamelCase) in the struct, but in its serialized text form should be in [snake_case](http://en.wikipedia.org/wiki/Snake_case).
 
-If no special handling is required, the backend will match the snake_cased serialized form of the argument to the UpperCamelCased name automatically without the need of writing any custom code. If you want to parse the serialized string data yourself for specific members of your command struct, you can make that member's type implement the [CustomSet](http://godoc.org/github.com/limetext/backend#CustomSet) interface for which an example is shown by the [MoveByType](http://godoc.org/github.com/limetext/backend/commands#MoveByType.Set) type (click Set to jump into the source code). If you want to completely bypass the default deserialization code for your command, you can make it implement the [CustomInit](http://godoc.org/github.com/limetext/backend#CustomInit) interface. 
+If no special handling is required, the backend will match the snake_cased serialized form of the argument to the UpperCamelCased name automatically without the need of writing any custom code. If you want to parse the serialized string data yourself for specific members of your command struct, you can make that member's type implement the [CustomSet](http://godoc.org/github.com/limetext/backend#CustomSet) interface for which an example is shown by the [MoveByType](http://godoc.org/github.com/limetext/commands#MoveByType.Set) type (click Set to jump into the source code). If you want to completely bypass the default deserialization code for your command, you can make it implement the [CustomInit](http://godoc.org/github.com/limetext/backend#CustomInit) interface. 
 
 # Registering your command with the backend
 
@@ -31,7 +31,7 @@ func init() {
 
 Go comes with [unit testing](http://golang.org/doc/code.html#Testing) functionality built in and every command should implement a test (or more) to ensure that it is functioning as expected and to prevent any regressions.
 
-See the [*_test.go](https://github.com/limetext/lime/tree/master/backend/commands) files for a couple of examples of how commands can be tested.
+See the [*_test.go](https://github.com/limetext/lime/tree/master/commands) files for a couple of examples of how commands can be tested.
 
 # Other references
 
