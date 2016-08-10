@@ -10,6 +10,12 @@ Your first step should be getting a build running on your machine. See the [[Bui
 
 See the [[Architectural Overview]] wiki page to get a better understanding of how the code base is organized.
 
+## Writing code
+
+Please follow the coding standards as mentioned in [Go Coding standards](https://github.com/golang/go/wiki/CodeReviewComments). This will help us to standardize our codebase with the Go community.
+
+If you find any inconsistencies of the codebase with the coding standards, please send a PR.
+
 # Where to Start
 
 ## Suggest tasks or finding inspiration
