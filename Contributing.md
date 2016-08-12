@@ -16,6 +16,23 @@ Please follow the coding standards as mentioned in [Go Coding standards](https:/
 
 If you find any inconsistencies of the codebase with the coding standards, please send a PR.
 
+## Pull requests
+
+When you start working on some code change, please create a new branch from the latest master.
+
+`git fetch origin`
+
+`git branch fix-of-this-issue` Creates a local branch with the same code as master.
+
+`git checkout fix-of-this-issue` Switches to the `fix-of-this-issue` branch.
+
+*Add files, do commits.*
+
+`git push remote fix-of-this-issue:fix-of-this-issue` Pushes the commits of `fix-of-this-issue` branch to the remote master.
+
+Send a PR of the `fix-of-this-issue` branch with the master. 
+By doing this, you won't be changing the master of your fork. It also adds to the readability of the PR.
+
 # Where to Start
 
 ## Suggest tasks or finding inspiration
