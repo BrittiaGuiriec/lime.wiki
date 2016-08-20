@@ -2,6 +2,7 @@ The build process is divided in several steps; one for the backend and one for e
 
 ```bash
 #!/usr/bin/env bash
+# # source: https://github.com/limetext/lime/wiki/Building-on-Ubuntu-16.04
 set -euo pipefail
 
 # Set the required environment variables.
@@ -11,6 +12,8 @@ export GODEBUG=cgocheck=0 # Required for the code to work with Go 1.6.
 
 # Set up the backend.
 sudo apt-get -y install git golang libonig-dev libonig2 mercurial python3.5 python3.5-dev
+# next line is from https://github.com/limetext/lime/issues/565
+go get github.com/limetext/sublime 
 go get github.com/limetext/backend
 cd $GOPATH/src/github.com/limetext/backend
 git submodule update --init --recursive
